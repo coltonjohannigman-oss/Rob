@@ -71,7 +71,12 @@ Format: **date | ticker | dir | score | blocking gate | price that day | outcome
 
 ### Paper strategy started 2026-12-10 (owner request): bounce after an earnings gap-down in a falling market
 - Rules and kill switch: `paper/BOUNCE_RULES.md`; log: `paper/bounce_trades.json`; report: `python paper/bounce.py report`.
-- Logged: **BIRK** flush (-22%, gap -15.8%, 4.9x volume by 10 CT), provisional entry $25.31, confirm at the close.
+- Logged: **BIRK** flush, CONFIRMED at the close $25.01 (-23.0%, gap -15.8%, 19.96M shares = 11.3x volume).
+- Logged: **SYM** follow at the close $31.96 (gap -6.6%, -10.2%, 3.6x volume, closed in the bottom 11% of its range;
+  no catalyst found — logged because the backtest did not require one).
+- After-close checks (3:10 PM CT): ADBE closed $204.11, above its $197.71 open (a reversal, not logged); CIEN closed
+  $233.56 (-11.6%, 2.4x volume) but its -5.8% gap stays under the 6.3% threshold (not logged); CAT -7.8% with a -4.6% gap
+  on only ~1.4x volume (not logged); GRAL opened flat (not a gap). QQQ closed $632.42 (-3.3%) on 55.6M (above average).
 - Checked and not logged: CIEN (gap -5.8% is under its 1-sigma threshold of 6.3%), ADBE (gap -5.0% but reversing up: a
   gap-down reversal, not this pattern, unless it closes below its $197.71 open), AVGO (gap up).
 - The CIEN $250/$270 call spread was NOT placed (owner chose paper tracking instead).
