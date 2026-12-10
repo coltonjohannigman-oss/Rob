@@ -71,7 +71,12 @@ events, broker mechanics, and bookkeeping. Do not improvise around it.
    `--grade` on sells), set/verify the stop, update `trades.md` on closes, then commit and push
    `agents.json` + `trades.md` + `pipeline.md` to the working branch so state survives the
    container. Update `pipeline.md` at session end even when nothing traded.
-10. If nothing qualifies, say so plainly and do not manufacture a trade — but name the
+10. **Paper strategy (owner request 2026-12-10):** check the Daily Losers scan for events that
+    meet `paper/BOUNCE_RULES.md` (earnings gap-down in a falling market), log them with
+    `python paper/bounce.py add ...`, confirm provisional entries after the close, record the
+    day-5/10/20 marks, write a post-mortem for every BACKFIRE, and print `bounce.py report`.
+    Paper only: never place an order from it.
+11. If nothing qualifies, say so plainly and do not manufacture a trade — but name the
     closest candidate and the single gate that stopped it, and state the count of consecutive
     no-trade sessions. At 8, run the PERSONA's FUNNEL TRIPWIRE and lead the report with it.
 

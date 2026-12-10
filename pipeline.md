@@ -69,6 +69,13 @@ Format: **date | ticker | dir | score | blocking gate | price that day | outcome
 
 ## Active
 
+### Paper strategy started 2026-12-10 (owner request): bounce after an earnings gap-down in a falling market
+- Rules and kill switch: `paper/BOUNCE_RULES.md`; log: `paper/bounce_trades.json`; report: `python paper/bounce.py report`.
+- Logged: **BIRK** flush (-22%, gap -15.8%, 4.9x volume by 10 CT), provisional entry $25.31, confirm at the close.
+- Checked and not logged: CIEN (gap -5.8% is under its 1-sigma threshold of 6.3%), ADBE (gap -5.0% but reversing up: a
+  gap-down reversal, not this pattern, unless it closes below its $197.71 open), AVGO (gap up).
+- The CIEN $250/$270 call spread was NOT placed (owner chose paper tracking instead).
+
 ### Session 2026-12-10 (Thu, 9:53 AM CT) — regime RISK-OFF (QQQ $646 under a declining 10-EMA $654.6 / 20-EMA $660.3; SPY $716 under $728 / $732; rally attempt from the 11/20 low $606.23 is on day 14 with no follow-through day — 11/27, 12/1 rose on lower volume — and 12/4 was distribution), ladder LEVEL 1 → cap 35% of $2,184 = $765, two positions max, ceiling ~$153 stocks / ~$306 ETFs; account now option Level 3 (debit spreads allowed, PERSONA: DEBIT SPREADS)
 
 - Breadth: IWM $267.9 and RSP $215.0 both broke under their 10/20-EMAs today; VIX 22.5. Volume is light everywhere: the first 80

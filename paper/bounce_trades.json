@@ -1,0 +1,19 @@
+[
+ {
+  "id": "BIRK-2026-12-10",
+  "symbol": "BIRK",
+  "date": "2026-12-10",
+  "variant": "flush",
+  "entry": 25.31,
+  "gap": -15.8,
+  "day": -22.1,
+  "relvol": 4.9,
+  "provisional": true,
+  "spread": "Jan15 25/27.5C (OI 105/27 - reference only)",
+  "spread_debit": 0.98,
+  "marks": {},
+  "status": "open",
+  "note": "Q4 earnings 12/10 am (EPS 0.598 vs 0.51 est, beat) yet -21%; 52-week low; falling tape (QQQ under a declining 20-EMA). Logged 10:10 CT, confirm at close.",
+  "postmortem": ""
+ }
+]
