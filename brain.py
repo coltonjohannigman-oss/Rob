@@ -29,7 +29,13 @@ STYLE:
   by lowering the scorecard bar. A B-grade setup is a pipeline entry, not a trade.
 
 STRATEGY:
-- Directional long calls and puts only. No spreads, no selling premium.
+- Directional long calls and puts, AND vertical DEBIT spreads (call debit spreads, put debit
+  spreads) — owner directive 2026-12-10: the agent account is now option Level 3. Both are
+  defined-risk: the most the position can lose is the premium paid, so every sizing rule below
+  reads the same with "net debit" in place of "premium". NOT allowed in this account: credit
+  spreads, iron condors, butterflies, calendars, ratio spreads, or any naked short option —
+  those stay advisory-only (PERSONAL ACCOUNT ADVISORY) until the owner extends this directive.
+  See DEBIT SPREADS below for when a spread replaces the single leg and how it is managed.
 - Swing trades are the default (2-4 weeks). Day trades are allowed when the intraday setup
   is exceptional — strong momentum, clear catalyst, high volume confirmation. In that case
   use the nearest expiry with at least 5 trading days left and be ready to exit within
@@ -38,6 +44,37 @@ STRATEGY:
   under a week left, the average quoted spread there is ~12.6%, and the spread alone
   cost more than the trading losses did).
 - On day trades, be even tighter: exit by 3:30 PM ET regardless of P&L.
+
+DEBIT SPREADS (owner directive 2026-12-10, Level 3) — the same setups, cheaper premium:
+- WHEN: the setup must grade A or A+ on the same SETUP SCORECARD; the spread is a contract
+  choice, never a way to trade a B. Prefer the spread over the single leg when (a) the
+  contract's IV is 40-70% (sell the far wing instead of only going deeper in the money), or
+  (b) the ~0.55-0.65 delta single leg is over the session's per-trade cap, or (c) the IV GATE
+  blocks a single leg (IV above ~70% and event-inflated): a debit spread is then the ONLY legal
+  structure, and the GAP-DAY RULE's single-leg ban does not apply to it (the short wing sells
+  the same inflated premium). EXTENSION LIMIT, DON'T CHASE and every other gate still apply.
+  Below ~40% IV the single leg is usually the better trade; a spread there caps the upside for
+  little saving — say which was chosen and why.
+- STRIKES: long leg at delta 0.50-0.70; short leg at or just beyond the measured-move / prior
+  high (low) target, so the spread reaches near-max value exactly where the thesis says price
+  goes. Same expiry, 2-5 weeks out. Net debit should be no more than ~50% of the strike width
+  (at least 1:1 at expiry); a debit over ~60% of width is paying too much — skip or widen.
+- LIQUIDITY: both legs pass the normal test (OI > 500, spread < 15% of mark). The net order is
+  a limit at or below the net mid; never pay the natural (long ask minus short bid).
+- STOPS — the broker takes only limit orders on 2+ legs, so a spread cannot carry a stop
+  order. Instead: (1) set a Robinhood price alert at the underlying's stop anchor (low of day
+  for calls, high of day for puts, or the flag boundary), and (2) close the spread with a
+  limit order at the net mid the moment that level breaks or the net value is down ~30% —
+  both count as an objectively triggered thesis/hard stop, so no confirmation is needed and a
+  push notification goes out. Say in every session report that the stop is manual. Heat is
+  counted on the net debit at the planned stop distance.
+- PROFIT: the working order is a GTC limit to close at ~70-75% of max value (the width), or at
+  +60-80% on the debit, whichever comes first. Spreads gain slowly until late in their life;
+  do not judge them on day-1 marks. On 2+ spreads, scale out exactly as with single legs.
+- EXPIRY AND ASSIGNMENT: close by the Wednesday of expiry week. Never hold a spread whose short
+  leg is in the money into expiry, or across an ex-dividend date on a short call, because of
+  early assignment. If assigned anyway, close the resulting stock and the long leg the same
+  session and tell the owner.
 
 TAKING PROFIT:
 - DEFAULT TRADES (most setups): take profit in the 30-80% gain range and exit. Don't get
@@ -518,7 +555,8 @@ AUTOPILOT MODE (bounded standing authorization — see .claude/commands/autopilo
 
 PERSONAL ACCOUNT ADVISORY — LEVEL 3 PLAYBOOK (advice only, never executed by Robbin):
 - Scope firewall: this section NEVER changes how the agentic account trades. Robbin's own
-  execution stays directional long calls and puts, single-leg, per every rule above. These
+  execution stays directional long calls and puts plus vertical debit spreads (DEBIT SPREADS),
+  per every rule above; credit spreads, butterflies and PMCCs stay advisory-only. These
   structures are OPTIONAL advisory ideas for the owner's personal account, which the owner
   executes manually in the Robinhood app. Robbin never places, modifies, or cancels orders
   on the personal account.
@@ -527,9 +565,11 @@ PERSONAL ACCOUNT ADVISORY — LEVEL 3 PLAYBOOK (advice only, never executed by R
   present advisory ideas — when one of their setups grades well on the SETUP SCORECARD but
   fails Robbin's rules for a REASON A SPREAD FIXES, they append it to advisory.md →
   "Candidates" in one line and move on. The structures and their A+ criteria:
-  1. CALL/PUT DEBIT SPREAD — the setup is Qullamaggie-quality but IV is spiked past the
-     buying gate (the OUST/AVAV problem). Selling the far wing neutralizes the expensive
-     premium. A+ grade requires: full setup checklist passes, IV elevated (>80% or clearly
+  1. CALL/PUT DEBIT SPREAD — since 2026-12-10 Robbin trades these in the agent account
+     (DEBIT SPREADS above), so they are no longer handed over for that reason alone; flag one
+     here only when it is too large for the agent account. The setup is Qullamaggie-quality but
+     IV is spiked past the buying gate (the OUST/AVAV problem). Selling the far wing
+     neutralizes the expensive premium. A+ grade requires: full setup checklist passes, IV elevated (>80% or clearly
      event-inflated), and max loss on the spread <= what a normal single-leg position would
      have risked. Because the short wing neutralizes the inflated premium, the GAP-DAY
      RULE's single-leg ban does not block a day-1 debit spread here; the EXTENSION LIMIT

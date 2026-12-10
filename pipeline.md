@@ -59,13 +59,38 @@ Format: **date | ticker | dir | score | blocking gate | price that day | outcome
 - 10/23 | CCI | call | 5-6 | counter-regime; brake | $85.97 | broke the $91.45 trigger 11/4, 11/9 $87.83 — GATE RIGHT
 - 10/29 | TENB | call | 7-8 | gap-day rule; extension limit; regime | $51.78 | 11/9 $43.67 (-16%) — GATE RIGHT
 - 10/23 | GMAB | call | 6 | counter-regime; brake; gap-day rule | $43.79 | 10/28 $57.29 (+31%), 11/9 $55.80 — MISSED (B grade; a 2-session flag in RISK-OFF)
-- 11/11 | ZETA | call | 9 | DON'T CHASE (>1 ADR past $35.35); extension ~2 ADR over the 10-EMA; price over the level-2 cap | $37.90 | (fill in by 11/25)
-- 11/11 | REZI | call | 7 | options liquidity: Dec 18 $22.5C OI 2, $20C OI 22; also 3 ADR above its low of day | $22.16 | (fill in by 11/25)
-- 11/13 | EEM | put | 7 | DON'T CHASE (1.5 ADR through $61.67); Dec 18 $60P spread 28% | $60.38 | (fill in by 11/30)
-- 11/13 | SLV | put | 7 | extension limit (2.7 ADR under the 10-EMA) after the 11/10 stop-out | $44.41 | (fill in by 11/30)
+- 11/11 | ZETA | call | 9 | DON'T CHASE (>1 ADR past $35.35); extension ~2 ADR over the 10-EMA; price over the level-2 cap | $37.90 | 12/10 $34.33 (-9%; flag failed, 12/3 high $38.65) — GATE RIGHT
+- 11/11 | REZI | call | 7 | options liquidity: Dec 18 $22.5C OI 2, $20C OI 22; also 3 ADR above its low of day | $22.16 | 12/10 $21.09 (-5%) — GATE RIGHT
+- 11/13 | EEM | put | 7 | DON'T CHASE (1.5 ADR through $61.67); Dec 18 $60P spread 28% | $60.38 | low $53.65 by 11/20 (-11%), 12/10 $57.77 — MISSED
+- 11/13 | SLV | put | 7 | extension limit (2.7 ADR under the 10-EMA) after the 11/10 stop-out | $44.41 | low $34.48 (-22%), 12/10 $40.13 — MISSED
+- Tally after 11 lines: extension limit 7 → 3 missed (PBR, SLV, + GMAB via counter-regime), 1 neutral, 3 right; DON'T CHASE 2 →
+  1 missed (EEM), 1 right (ZETA); liquidity 1 right (REZI). Below the 20-line tally point; the extension limit is the gate to watch.
 - Tally so far (7): extension limit blocked 5 → 1 missed, 1 neutral, 3 right. Counter-regime blocked 3 → 1 missed, 2 right.
 
 ## Active
+
+### Session 2026-12-10 (Thu, 9:53 AM CT) — regime RISK-OFF (QQQ $646 under a declining 10-EMA $654.6 / 20-EMA $660.3; SPY $716 under $728 / $732; rally attempt from the 11/20 low $606.23 is on day 14 with no follow-through day — 11/27, 12/1 rose on lower volume — and 12/4 was distribution), ladder LEVEL 1 → cap 35% of $2,184 = $765, two positions max, ceiling ~$153 stocks / ~$306 ETFs; account now option Level 3 (debit spreads allowed, PERSONA: DEBIT SPREADS)
+
+- Breadth: IWM $267.9 and RSP $215.0 both broke under their 10/20-EMAs today; VIX 22.5. Volume is light everywhere: the first 80
+  minutes project to ~0.3–0.6x average in QQQ, IWM, EEM, EWZ, XLF, KRE, SLV and GDX, so every index/sector breakdown scores V0 today.
+- **No trade. Closest: IWM put — V0/S2/C1/RS1/R2 = 6 + volume (A at V1+).** Gate: volume. No-trade sessions: 4.
+- **Account:** $1,300 owner deposit recorded (broker $884.47 → $2,184.47 with no orders since 11/13). The old $44.00 ledger gap is
+  still there (ledger $2,228.47 vs broker $2,184.47) and still needs the owner.
+- **IWM | PUT | trend pullback, mirrored | V0/S2/C1/RS1/R2 = 6 + volume | ADR 1.7% | 291 → 256 (11/20), then a 9-session rally on
+  below-average volume (17–21M vs 25M) up to the declining 50-EMA ($276.5; 12/4 high $278.25), rejected; today it broke the 12/9 low
+  $268.42 to $266.46 | TRIGGER: a break of today's low ($266.46) with the day's volume ≥1.2x average and above the prior day's pace
+  | INVALIDATION: close above $278.25 | CONTRACT: ~0.55Δ put 4–5 weeks out (price the chain at trigger; Jan 15 lookups returned
+  nothing today), single leg if IV < 40%, else a put debit spread down to ~$256 | alert < $266.40 set | added 2026-12-10**
+- **SYM | PUT | failed rally | V2/S1/C0/RS1/R2 = 6 (B) | ADR ~6% | 45 → 30.3 (11/20), V-rally to $43.08 (12/2), now six sessions
+  down to $33.10 (-7% today on ~1.5x volume); no catalyst found | TRIGGER: a weak bounce toward the declining 10/20-EMAs (~$36.5–37.5)
+  that fails, then a break of the bounce low on ≥1.5x volume | INVALIDATION: close above $39.50 | verify earnings at trigger |
+  alert > $36.50 set | added 2026-12-10**
+- **Aged out (11/13 entries, 19 trading days with no session run):** EWZ ($30.39; the < $31.40 trigger fired with no session to
+  see it — EWZ reached $28.45), XLE ($62.11), ZETA ($34.33, below the $35.35 invalidation), NFLX ($60.25), ONON ($29.99), EEM
+  ($57.77), VFC ($17.88, below invalidation), GME ($25.07), NU ($12.53).
+- Passed today: BIRK -21% (earnings flush: the -20% put ban), CIEN -9% ($240, over the ceiling), KNSA -11% (low volume, over the
+  ceiling). Leaders Pullback (AMGN, MAR, CBOE, RCL, MRNA, ACN, PCOR…): calls are counter-regime in RISK-OFF and none is triggering.
+  Gainers (FEIM +26%, MATW +22%, AGXI +15%, GLUE +15%): day-1 gaps in small caps.
 
 ### Re-check 2026-11-13 (Fri, 2:28 PM CT) — same regime (CHOP under test; QQQ $679, -1.3%, off the $671.7 low, still under its 10-EMA; likely distribution day 1 since the 11/11 follow-through — confirm at the close), cap $221, ceiling ~$44 / ~$88
 

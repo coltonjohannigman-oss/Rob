@@ -58,8 +58,10 @@ events, broker mechanics, and bookkeeping. Do not improvise around it.
    B grades go into `pipeline.md` with their upgrade trigger, and get a price alert.
    Any candidate that scored 7+ but was blocked by a gate gets a line in `pipeline.md` →
    Pass audit (gate, price today); fill in outcomes for audit lines that are 10 sessions old.
-   Setups that grade well but fail for a spread-fixable reason (e.g. IV spiked) go into
-   `advisory.md` → Candidates for the owner's `/personal` session — don't present them here.
+   Setups that grade well but fail for a spread-fixable reason (IV spiked, single leg over the
+   cap) are now traded HERE as vertical debit spreads (PERSONA: DEBIT SPREADS, Level 3 since
+   2026-12-10) — review the two-leg order and present it like any other A/A+ ticket, with the
+   manual-stop plan. Only spreads too large for the agent account go to `advisory.md`.
 8. **Wait for my explicit confirmation before opening any position or making a discretionary
    sell.** (Confirmation stays ON until I say otherwise. The scoped exceptions live in the
    PERSONA's ORDER MANAGEMENT AUTHORIZATION and DECISION LATENCY sections: managing orders on

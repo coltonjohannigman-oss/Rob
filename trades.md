@@ -305,7 +305,8 @@ A+ needs room to reach +2R.
   costs about 18% of the account, against the 1-2% that Tharp and Minervini work with. The
   CHOP cap was then raised from 20% to 25% the same day; the heat cap (18%) and the
   60%-deployed cap were not changed.
-- Option level. The agent account is Level 2 (long calls and puts only). Debit spreads would
+- ~~Option level.~~ DECIDED 2026-12-10: the owner upgraded the agent account to Level 3; the
+  persona now allows vertical debit spreads (DEBIT SPREADS). Original note: Debit spreads would
   roughly halve the cost and the IV exposure of every trade and widen the affordable universe
   several-fold, but need Level 3.
 - A scheduled daily session, so that triggers are seen on the day they fire.
