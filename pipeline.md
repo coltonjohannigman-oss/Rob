@@ -62,12 +62,23 @@ Format: **date | ticker | dir | score | blocking gate | price that day | outcome
 - 11/11 | ZETA | call | 9 | DON'T CHASE (>1 ADR past $35.35); extension ~2 ADR over the 10-EMA; price over the level-2 cap | $37.90 | 12/10 $34.33 (-9%; flag failed, 12/3 high $38.65) — GATE RIGHT
 - 11/11 | REZI | call | 7 | options liquidity: Dec 18 $22.5C OI 2, $20C OI 22; also 3 ADR above its low of day | $22.16 | 12/10 $21.09 (-5%) — GATE RIGHT
 - 11/13 | EEM | put | 7 | DON'T CHASE (1.5 ADR through $61.67); Dec 18 $60P spread 28% | $60.38 | low $53.65 by 11/20 (-11%), 12/10 $57.77 — MISSED
+- 12/11 | XLE | put | 7 | extension limit (2.4 ADR under the 10-EMA on a -3% oil gap) | $59.86 pre-mkt | outcome due 12/28
+- 12/11 | GME | put | 8 | extension limit (5.6 ADR under the 10-EMA, earnings gap day 1) | $21.26 pre-mkt | outcome due 12/28
 - 11/13 | SLV | put | 7 | extension limit (2.7 ADR under the 10-EMA) after the 11/10 stop-out | $44.41 | low $34.48 (-22%), 12/10 $40.13 — MISSED
 - Tally after 11 lines: extension limit 7 → 3 missed (PBR, SLV, + GMAB via counter-regime), 1 neutral, 3 right; DON'T CHASE 2 →
   1 missed (EEM), 1 right (ZETA); liquidity 1 right (REZI). Below the 20-line tally point; the extension limit is the gate to watch.
 - Tally so far (7): extension limit blocked 5 → 1 missed, 1 neutral, 3 right. Counter-regime blocked 3 → 1 missed, 2 right.
 
 ## Active
+
+### Session 2026-12-11 (Fri, 8:02 AM CT, pre-open) — regime RISK-OFF (QQQ $633.9 pre-mkt under a declining 10-EMA $650.6 / 20-EMA $657.7; SPY $703.6 under $723.6 / $729.7; 12/10 was a heavy distribution day: QQQ -3.2% on 58.7M vs 44.8M, SPY -2.9% on 69.8M; the 11/20 rally low $606.23 still holds, so the rally attempt is alive but day 15 with no follow-through), ladder LEVEL 1 → cap 35%, two positions max
+- Breadth: IWM $264.05 and RSP $212.8 both under declining 10/20-EMAs. VIX 26.1 (22.5 on 12/10). Government funding deadline is today (12/11); FOMC next week.
+- **Reconcile OPEN:** broker cash $3,848.18 vs ledger $2,228.47 (gap $1,619.71). No option orders since 11/10; broker was $2,184.47 on 12/10, so +$1,663.71 arrived overnight (likely an owner deposit) and the old $44 ledger excess is still there. Sizing from the LOWER ledger figure until the owner confirms: cap 35% x $2,228 = $780; ceiling ~$156 stocks / ~$312 ETFs.
+- **IWM (day 2): TRIGGERED 12/10.** It broke $266.46 and closed $264.13 on 32.3M = 1.25x the 20-day average and above the prior day's 26.5M. Pre-market $264.05: 0.5 ADR past the trigger (DON'T CHASE passes) and 1.5 ADR under the 10-EMA $271.15 (EXTENSION passes). Re-score live after 8:45 CT. Jan 15 $265P $8.075 (Δ -0.49, IV 24.8%, OI 51.9k, spread 1.4%): one contract ($808) is over the $780 cap. Jan 15 $265/$255 put debit spread ~$3.50 net (35% of width), so 2 spreads = ~$700 fits and allows a scale-out. Target: the 11/20 low $256.32. Stop anchor: today's high of day.
+- **SYM (day 2): not triggered.** $32.35 pre-market, no bounce toward the $36.5–37.5 EMA zone yet.
+- **GME | PUT | EP-down (earnings) | V2/S1/C2/RS1/R2 = 8 on score, GATE FAILS | ADR ~3% | gapped -15.6% to $21.26 pre-market out of a 6-week $24.70–27.74 base, under its 50-EMA | GATE: ~5.6 ADR under the 10-EMA (~$25.5, EXTENSION LIMIT); day 1 | TRIGGER: a post-gap flag of at least 3 sessions inside today's range, then a break of the flag low by the ORL rules on ≥1.5x volume (EXTENSION LIMIT flag amendment), or a weak bounce toward $23.5–24.7 that fails | INVALIDATION: close above $24.70 (the old base low) | CONTRACT: check IV and Jan 15 strikes at the trigger | added 2026-12-11**
+- Passed pre-open: XLE -3.1% pre-market to $59.86 (oil), 2.4 ADR under its 10-EMA, so EXTENSION blocks it (pass audit). RH -7.5% to $77 (earnings): ~4.5 ADR under its 10-EMA. PL -13.5% to $10.70: a failed 2-day pop in a downtrend, and its contracts are under $1. DELL -7% ($307, over the ceiling). Gainers (WHD +15%, CORT +11.5%, airlines +4–5%): day-1 gaps, and calls are counter-regime. Leaders Pullback (CBOE, TLN, RCL, ANF, CLX, PCOR, TGTX, BOX, BRZE, REPL, STGW, BB): calls are counter-regime (R0), so they max out at A (8) and need V2/S2/C2/RS2. None qualifies pre-market.
+
 
 ### Paper strategy started 2026-12-10 (owner request): bounce after an earnings gap-down in a falling market
 - Rules and kill switch: `paper/BOUNCE_RULES.md`; log: `paper/bounce_trades.json`; report: `python paper/bounce.py report`.
