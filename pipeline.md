@@ -83,7 +83,7 @@ Format: **date | ticker | dir | score | blocking gate | price that day | outcome
 - **11:01 AM CT midday re-check: NO TRADE. Both put triggers failed by reversal.**
   - Neither low broke. Index reversal off the open: QQQ $641.9 (+1.5%), SPY $708.8 (+0.7%).
   - XLK $156.32 (+1.4%), high of day $157.30, now above its stop anchor.
-    - Volume through 11:00 CT is 2.85M vs 3.06M on 12/10. That is below pace, and the buying came on the up-leg.
+    - Volume through 11:00 CT is 2.85M vs 2.79M on 12/10 (1.02x). The volume went into the reversal up, not the breakdown.
     - Setup voided for today. Keep it on the watchlist only if it rolls back under $153.46 in a later session.
   - IWM $265.91 (+0.7%), high of day $266.40. It reclaimed 12/10's $264.13 close, so the breakdown failed.
     - Volume through 11:00 CT is 4.53M vs 5.61M on 12/10.
