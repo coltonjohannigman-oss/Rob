@@ -80,6 +80,17 @@ Format: **date | ticker | dir | score | blocking gate | price that day | outcome
 - **9:05 AM CT wide sweep (owner asked for more options): 40 sector/country/commodity ETFs ranked by 1-month move, trend and extension.** Almost every sleeve name made the same shape: a low-volume rally from 11/20 to 12/3, a rejection under the declining 50-EMA, then a breakdown on 12/10. Today's first-30-minute volume vs 12/10: XLK 1.28x, ARKK 2.0x, COPX 1.9x, URA 1.6x, IWM 0.78x, SMH 0.76x, EEM 0.94x, XLF 0.97x.
 - **XLK | PUT | trend pullback, mirrored (failed rally to the declining 50-EMA, broke the 12/7 low $156.12 on 12/10) | V?/S2/C1/RS2/R2 = 7 + volume (A at V1, A+ at V2) | ADR 3.1%, ADX 28.5 | 3-month -17.8% vs SPY -8%; 1.3 ADR under the 10-EMA $160.0 | broke its 15-min ORL to $153.46, then bounced to $154.41 (+0.1%), so it is NOT triggered | TRIGGER: a break of today's low $153.46 on volume above 12/10's pace | STOP: high of day ($155.12 at 9:04), so ~1.7 points of risk | TARGET: the 11/20 low $148.09 | CONTRACT: Jan 15 $155P $6.80/7.75 (mark $7.28, Δ -0.48, IV 38%, OI 2,581, spread 13%): single leg, since IV < 40%; one contract = ~$728, which fits the $1,347 cap | estimated R:R ~3:1 (≈ -12% at the stop vs ≈ +35–40% at $148) | alert < $153.40 set | added 2026-12-11**
 - IWM alert < $262.35 set (today's low $262.40).
+- **11:01 AM CT midday re-check: NO TRADE. Both put triggers failed by reversal.**
+  - Neither low broke. Index reversal off the open: QQQ $641.9 (+1.5%), SPY $708.8 (+0.7%).
+  - XLK $156.32 (+1.4%), high of day $157.30, now above its stop anchor.
+    - Volume through 11:00 CT is 2.85M vs 3.06M on 12/10. That is below pace, and the buying came on the up-leg.
+    - Setup voided for today. Keep it on the watchlist only if it rolls back under $153.46 in a later session.
+  - IWM $265.91 (+0.7%), high of day $266.40. It reclaimed 12/10's $264.13 close, so the breakdown failed.
+    - Volume through 11:00 CT is 4.53M vs 5.61M on 12/10.
+    - Drop it from active. Re-add only on a new close under $262.
+  - GME $22.16: no trigger (alert > $23.50 still set).
+  - SYM $32.49 (+1.6%): no change.
+  - No-trade sessions: 5. Cash $3,848.18.
 - Liquidity passes in the sweep: ARKK Jan 15 $68P (OI 305, spread 17%), URA Jan 15 $28P (OI 373, spread 37%), COPX Jan 15 $60P (OI 3,131 but spread 27%, over the 25% exception limit). Good charts, but the chains are too thin for a spread to fix. SMH/EEM/XLF: volume is under 12/10's pace. KRE: 2.4 ADR under its 10-EMA (EXTENSION). XLB/XHB/GDX/TLT/XLC: up or mixed trend.
 - **SYM (day 2): not triggered.** $32.35 pre-market, no bounce toward the $36.5–37.5 EMA zone yet.
 - **GME | PUT | EP-down (earnings) | V2/S1/C2/RS1/R2 = 8 on score, GATE FAILS | ADR ~3% | gapped -15.6% to $21.26 pre-market out of a 6-week $24.70–27.74 base, under its 50-EMA | GATE: ~5.6 ADR under the 10-EMA (~$25.5, EXTENSION LIMIT); day 1 | TRIGGER: a post-gap flag of at least 3 sessions inside today's range, then a break of the flag low by the ORL rules on ≥1.5x volume (EXTENSION LIMIT flag amendment), or a weak bounce toward $23.5–24.7 that fails | INVALIDATION: close above $24.70 (the old base low) | CONTRACT: check IV and Jan 15 strikes at the trigger | added 2026-12-11**
