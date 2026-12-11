@@ -3,7 +3,7 @@
     "b7763d77": {
       "id": "b7763d77",
       "name": "Robbin",
-      "balance": 3892.18,
+      "balance": 3848.18,
       "created_at": "2026-06-29T13:45:01.387963+00:00",
       "spent": 0.0,
       "realized_pnl": 329.81999999999994
@@ -334,6 +334,14 @@
       "type": "credit",
       "note": "Owner deposit 2026-12-10/11 overnight (broker 2184.47 -> 3848.18, no orders in between; owner confirmed 12/11)",
       "timestamp": "2026-12-11T14:12:10.474769+00:00"
+    },
+    {
+      "id": "1baa9a47",
+      "agent_id": "b7763d77",
+      "amount": -44.0,
+      "type": "debit",
+      "note": "Reconcile to broker cash $3,848.18 (2026-12-11): $44.00 ledger excess of unknown origin, first seen 12/10. Owner has no record of it and asked to match the broker. Funding adjustment, not trading P&L.",
+      "timestamp": "2026-12-11T14:15:18.962355+00:00"
     }
   ]
 }
