@@ -144,8 +144,13 @@ missing from the stats entirely — see the process note of that date.)
 
 ## Open positions
 
-(none — 100% cash. Ledger $928.47; broker cash $884.47 on 2026-11-13, all settled. The $44.00 gap
-is unchanged and is not trading; it still NEEDS OWNER CONFIRMATION before the ledger is adjusted.)
+**SLV Jan 15 '27 $39/$35 put debit spread x6** — opened 2026-12-14 9:38 AM CT @ $1.60 net ($960; long $39P 2.56, short $35P 0.96; order 6b200d80).
+- Setup: trend pullback, mirrored (SLV $61 → $34.48, 9-session low-volume rally to $42.55 rejected under the declining 50-EMA, broke the 12/11 low $38.51). Score V1/S1/C1/RS2/R2 = 7 → A. Cap $1,347; sized 6 (25%) for the borderline volume and FOMC week.
+- STOP (manual, spreads take no stop orders): SLV above $38.71 (12/14 high of day; Robinhood alert 43b7ccef) OR spread net ≤ ~$1.12 (-30%) → close all at the net mid, no confirmation needed. Cancel the working TP order first (one-order lock).
+- PROFIT: GTC close 3 @ $2.20 (+37.5%, order 6b200d94) working. Then stop on the other 3 to breakeven ($1.60) and GTC the rest at ~$2.85. Target: SLV $34.48 (11/25 low). Close everything by Wed 2027-01-13.
+- Event risk: FOMC this week; a manual stop does not protect against an overnight gap.
+
+(Ledger reconciled to broker 2026-12-11; the $44 gap was closed at the owner's direction.)
 
 ---
 

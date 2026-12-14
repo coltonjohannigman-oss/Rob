@@ -5,7 +5,7 @@
       "name": "Robbin",
       "balance": 3848.18,
       "created_at": "2026-06-29T13:45:01.387963+00:00",
-      "spent": 0.0,
+      "spent": 960.0,
       "realized_pnl": 329.81999999999994
     }
   },
@@ -342,6 +342,14 @@
       "type": "debit",
       "note": "Reconcile to broker cash $3,848.18 (2026-12-11): $44.00 ledger excess of unknown origin, first seen 12/10. Owner has no record of it and asked to match the broker. Funding adjustment, not trading P&L.",
       "timestamp": "2026-12-11T14:15:18.962355+00:00"
+    },
+    {
+      "id": "5bb7a9df",
+      "agent_id": "b7763d77",
+      "amount": -960.0,
+      "type": "debit",
+      "note": "SLV Jan15'27 $39/$35 put debit spread x6 @ $1.60 net (long 2.56 / short 0.96; order 6b200d80) 2026-12-14 9:38 CT \u2014 trend pullback mirrored, V1/S1/C1/RS2/R2=7 A",
+      "timestamp": "2026-12-14T15:39:10.251530+00:00"
     }
   ]
 }
