@@ -144,7 +144,7 @@ Format: **date | structure (strikes / expiries / qty) | debit or credit | max lo
 |---|---|---|---|---|
 | Roth IRA (••7501) | $2,040 | $26 | +$72 (+3.7%) | 20 positions; ~55% tech/AI (QQQ, VGT, SMH, CIBR, CHAT, NVDA, META, PLTR, VONG, IBM); SPY and VOO duplicate each other |
 | Emergency Fund (••6977) | $1,449 (+$60 pending) | $3 | -$26 (-1.8%) | only 44% in T-bill ETFs (SGOV, USFR); 56% equities including GDX (-12%), which is mismatched for emergency money |
-| Car (••6977→••7279) | $1,027 (+$42 pending) | $6 | -$23 (-2.4%) on stocks | 62% in two single stocks (AMZN, NFLX) + QQQ + ~$85 crypto; risky if the purchase is within ~2 years |
+| Car (••7279) | $1,027 (+$42 pending) | $6 | -$23 (-2.4%) on stocks | 62% in two single stocks (AMZN, NFLX) + QQQ + ~$85 crypto; risky if the purchase is within ~2 years |
 | House Fund (••6106) | $298 | $0.47 | -$26 (-8.0%) | six small single stocks (AMZN, VYM, AMD -21%, AAPL, F -19%, SOFI -29%) |
 
 Suggestions given (owner executes manually): Emergency → move GDX, QQQ, SCHD and VYM into SGOV/USFR (or cash sweep); taxable, so the losses are harvestable (watch wash sales).
