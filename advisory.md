@@ -135,3 +135,19 @@ Format: **date | structure (strikes / expiries / qty) | debit or credit | max lo
   = $270 max loss, $730 max gain, BE $172.30, debit 27% of width. Invalidation: close above $184 | B (V1/S1/C2/RS2/R2 = 8 on the
   trigger; IV 32% does not meet the "IV > 80%" debit-spread A+ bar; $270 > the $239 6% cap, and the NVDA spread already uses the whole
   advisory risk budget) | watch only
+
+---
+
+## Savings & retirement accounts review — 2026-12-14 11:31 AM CT (owner asked from /trade; advice only, Robbin cannot trade these)
+
+| Account | Value | Cash | Unrealized | Main issue |
+|---|---|---|---|---|
+| Roth IRA (••7501) | $2,040 | $26 | +$72 (+3.7%) | 20 positions; ~55% tech/AI (QQQ, VGT, SMH, CIBR, CHAT, NVDA, META, PLTR, VONG, IBM); SPY and VOO duplicate each other |
+| Emergency Fund (••6977) | $1,449 (+$60 pending) | $3 | -$26 (-1.8%) | only 44% in T-bill ETFs (SGOV, USFR); 56% equities including GDX (-12%), which is mismatched for emergency money |
+| Car (••6977→••7279) | $1,027 (+$42 pending) | $6 | -$23 (-2.4%) on stocks | 62% in two single stocks (AMZN, NFLX) + QQQ + ~$85 crypto; risky if the purchase is within ~2 years |
+| House Fund (••6106) | $298 | $0.47 | -$26 (-8.0%) | six small single stocks (AMZN, VYM, AMD -21%, AAPL, F -19%, SOFI -29%) |
+
+Suggestions given (owner executes manually): Emergency → move GDX, QQQ, SCHD and VYM into SGOV/USFR (or cash sweep); taxable, so the losses are harvestable (watch wash sales).
+Car / House → match the risk to the time horizon: money needed within ~2-3 years goes to T-bills; consolidate single stocks into one broad fund only if the horizon is 5+ years.
+Roth → consolidate into ~4-5 funds (one US total-market/S&P core, international, optional dividend + growth tilt); sell inside the Roth is tax-free; invest the idle cash; 2026 contribution room until 2027-04-15.
+Note: the agent account's open SLV put spread is bearish metals while the Emergency Fund holds GDX (bullish miners); they partially offset.
