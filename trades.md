@@ -149,6 +149,7 @@ missing from the stats entirely — see the process note of that date.)
 - STOP (manual, spreads take no stop orders): SLV above $38.71 (12/14 high of day; Robinhood alert 43b7ccef) OR spread net ≤ ~$1.12 (-30%) → close all at the net mid, no confirmation needed. Cancel the working TP order first (one-order lock).
 - PROFIT: GTC close 3 @ $2.20 (+37.5%, order 6b200d94) working. Then stop on the other 3 to breakeven ($1.60) and GTC the rest at ~$2.85. Target: SLV $34.48 (11/25 low). Close everything by Wed 2027-01-13.
 - Event risk: FOMC this week; a manual stop does not protect against an overnight gap.
+- 12/14 close check (2:40 CT): SLV $37.91, spread $1.695 (+5.9%). Stop not hit (high of day $38.71). 1R = ~$72 at the $38.71 stop, ~$288 at the -30% backstop.
 
 (Ledger reconciled to broker 2026-12-11; the $44 gap was closed at the owner's direction.)
 

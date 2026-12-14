@@ -91,6 +91,12 @@ Format: **date | ticker | dir | score | blocking gate | price that day | outcome
   - IWM $261.50 has broken its 12/11 low $262.33. Re-add it only on a CLOSE under $262 (per 12/11), so recheck at 2:40.
   - XLK $154.53: trigger $153.46 not hit.
   - No new entry: FOMC this week, the SLV position is open, and nothing new is triggered.
+- **2:40 PM CT (session end):** SLV $37.91 (-3.6%), 1.6 ADR under its 10-EMA $40.35. High of day held at $38.71, so the stop never triggered.
+  - Spread mark $2.795 - $1.10 = $1.695 (+5.9%, +$57 on 6). TP order 6b200d94 (3 @ $2.20 GTC) is working. The stop alert (SLV > $38.71) carries overnight. The stop is manual and does not protect against a gap.
+  - QQQ $635.5 (-0.8%), SPY $700.1 (-0.7%): a rejection at the declining 10-EMAs. Regime still RISK-OFF.
+  - IWM $262.04, right at the $262 close line: check tomorrow's open (a close under $262 → re-add the put watch, trigger a break of today's low).
+  - XLK $154.15: trigger $153.46 not hit, alert set.
+- No-trade streak reset: 1 trade today (SLV).
 
 ### Session 2026-12-11 (Fri, 8:02 AM CT, pre-open) — regime RISK-OFF (QQQ $633.9 pre-mkt under a declining 10-EMA $650.6 / 20-EMA $657.7; SPY $703.6 under $723.6 / $729.7; 12/10 was a heavy distribution day: QQQ -3.2% on 58.7M vs 44.8M, SPY -2.9% on 69.8M; the 11/20 rally low $606.23 still holds, so the rally attempt is alive but day 15 with no follow-through), ladder LEVEL 1 → cap 35%, two positions max
 - Breadth: IWM $264.05 and RSP $212.8 both under declining 10/20-EMAs. VIX 26.1 (22.5 on 12/10). Government funding deadline is today (12/11); FOMC next week.
