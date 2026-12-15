@@ -71,6 +71,25 @@ Format: **date | ticker | dir | score | blocking gate | price that day | outcome
 
 ## Active
 
+### Session 2026-12-15 (Tue, 8:40 AM CT) — regime RISK-OFF (QQQ $636.8 (+0.8%) under a declining 10-EMA $645.7 / 20-EMA $653.7; SPY $699.7 under $716.1 / $724.5; 12/14 was a failed bounce at the 10-EMAs but on LOWER volume (QQQ 39.0M vs 55.0M, SPY 51.8M vs 61.2M), so it is not a distribution day; the 11/20 rally low still holds), ladder LEVEL 1 → cap 35% x $3,848 = $1,347, two positions max, ceiling ~$269 stocks / ~$539 ETFs
+- Breadth: IWM $260.9 (12/14 close $260.92, under $262) and RSP $210.4, both under declining 10/20-EMAs. VIX 23.9.
+- **Macro calendar corrected:** the December FOMC was 12/8–9 and November CPI came out 12/10 (Fed and BLS calendars). Both are already past. The "FOMC this week" notes from 12/11 and 12/14 were wrong. No binary-event restriction this week; the next FOMC is 1/26–27.
+- Ledger $2,888.18 cash + $960 open = $3,848.18. Broker cash $2,887.92 ($0.26 = fees). Stats unchanged: 13 closed, matching trades.md.
+- **SLV spread (6 x $39/$35P, cost $1.60):**
+  - SLV $38.48 (+1.9%), high of day $38.575, under the $38.71 stop anchor.
+  - Spread mark $2.41 − $0.865 = $1.545 (−3.4%, −$33).
+  - TP order 6b200d94 (3 @ $2.20 GTC) is working. The stop alert (SLV > $38.71) is set.
+  - Not in the profit band. Hold.
+- Pipeline:
+  - **IWM: re-added (closed $260.92 < $262).** Trigger: a break of the 12/14 low $260.89. It ticked to $260.81 at the open, but the first 10 minutes traded 0.36M vs 0.71M on 12/14, so V0 → not a trade. Re-check at ~10:45 CT. The stop anchor would be the high of day. Contract: Jan 15 $260P, or the $260/$250 spread at IV > 40% (unlikely).
+  - XLK $154.29: the $153.46 trigger is not hit (low $153.90). Alert set.
+  - GME $20.84: day 2 inside the 12/11 range, so no flag yet. SYM $32.97 (+7.3%): bouncing toward the $34.8 10-EMA. Watch for a failure there; no trigger yet.
+- Scans at 8:45 CT (early, so relative volume is not yet meaningful):
+  - Losers: ABSI −25.6% on 10.7x (a $1.8B biotech, news gap, $7.6 with a thin chain). This is a day-1 −25% flush, so EXTENSION blocks it. Not a paper-bounce entry: it fails rule 5 (large cap / liquid chain). Korean bank ADRs (WF, SHG, KB −7%) trade thin volume.
+  - Gainers: ORCL +10% ($108.5, earnings), ARM +6.8%, CBRS +6.8%, MRVL/ALAB/CRDO/NBIS +4% (a semis bounce). Day-1 gaps are counter-regime for calls, so they're a watch only.
+  - Smart Money: none. Leaders Pullback (REGN, AMGN, TLN, CBOE, BIIB, ANF, INSM, DLTR, CLX, BBIO, BRZE, REPL, NCLH, BB): calls are counter-regime (R0), so A max with V2/S2/C2/RS2. None has volume yet.
+- Paper bounce: no new events. BIRK and SYM are open; their day-5 marks are due 12/17.
+
 ### Session 2026-12-14 (Mon, 9:26 AM CT) — regime RISK-OFF (QQQ $648.3 (+1.2%) testing a declining 10-EMA $648.8, under the declining 20-EMA $656.0; SPY $710.3 under $720.3 / $727.4; the 11/20 rally low still holds; 12/10 distribution), ladder LEVEL 1 → cap 35% x $3,848 = $1,347, two positions max, ceiling ~$269 stocks / ~$539 ETFs
 - Breadth: IWM $264.7 and RSP $212.7 both under declining 10/20-EMAs. VIX 22.3 (26.1 on 12/11). FOMC this week (date from the 12/11 note, not re-verified).
 - Ledger $3,848.18 = broker cash. No positions, no open orders, no scheduled check-ins. Stats: 13 closed (matches trades.md), PF 2.35, outlier-dependent, losing streak 3.
