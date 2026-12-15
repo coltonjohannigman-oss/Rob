@@ -118,6 +118,16 @@ Format: **date | ticker | dir | score | blocking gate | price that day | outcome
   - CONTRACT: Jan 15 $39/$35P, ~$1.42 now; ~6 spreads under the Level-2 cap $944 (1R ≈ $180–200, budget $283).
   - Alert SLV > $39.50 (8657b46b), set at the owner's request.
   - Added 2026-12-15.
+- **2:40 PM CT (session end):**
+  - Tape: SPY $692.2 (−0.8%), QQQ $631.2 (−0.1%), IWM $257.3 (−1.4%, at the low of day), RSP $208.2 (−1.0%). Breadth is weak; the regime stays RISK-OFF. Check SPY volume vs 12/14 tomorrow for a distribution count.
+  - SLV $38.75 (+2.6%), high of day $39.17, so the $39.50 alert never triggered. The re-entry watch carries to tomorrow.
+  - IWM $257.35 is closing on its lows, $1.03 above the 11/20 low $256.32.
+    - The new stop rule passes: the high of day $261.59 is 0.89 ADR away.
+    - R:R still fails until the 11/20 low breaks and a deeper target is defined. Pull the Oct–Nov chart before re-scoring.
+  - COIN $91.35: bounced off $88.85, still under its $94.4 high of day. No trigger (alert > $96).
+  - XLK $153.31 flat, GME $20.63, SYM $32.03 (faded from $32.97; no rejection at the $34.8 10-EMA yet). No triggers.
+  - Paper bounce: PFE opened $27.30 vs $27.96 (−2.4% gap), under the 3% minimum (rule 1). Not logged.
+  - Ledger $3,776.18 cash, no positions, ladder LEVEL 2. No new entries today.
 
 
 ### Session 2026-12-14 (Mon, 9:26 AM CT) — regime RISK-OFF (QQQ $648.3 (+1.2%) testing a declining 10-EMA $648.8, under the declining 20-EMA $656.0; SPY $710.3 under $720.3 / $727.4; the 11/20 rally low still holds; 12/10 distribution), ladder LEVEL 1 → cap 35% x $3,848 = $1,347, two positions max, ceiling ~$269 stocks / ~$539 ETFs
