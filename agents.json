@@ -3,10 +3,10 @@
     "b7763d77": {
       "id": "b7763d77",
       "name": "Robbin",
-      "balance": 3848.18,
+      "balance": 3776.18,
       "created_at": "2026-06-29T13:45:01.387963+00:00",
-      "spent": 960.0,
-      "realized_pnl": 329.81999999999994
+      "spent": 0.0,
+      "realized_pnl": 257.81999999999994
     }
   },
   "transactions": [
@@ -350,6 +350,18 @@
       "type": "debit",
       "note": "SLV Jan15'27 $39/$35 put debit spread x6 @ $1.60 net (long 2.56 / short 0.96; order 6b200d80) 2026-12-14 9:38 CT \u2014 trend pullback mirrored, V1/S1/C1/RS2/R2=7 A",
       "timestamp": "2026-12-14T15:39:10.251530+00:00"
+    },
+    {
+      "id": "62e170f8",
+      "agent_id": "b7763d77",
+      "amount": 888.0,
+      "type": "credit",
+      "note": "SLV Jan15'27 $39/$35 put debit spread x6 closed @ $1.48 net (long 2.36 / short 0.88; order 6b216f18) 2026-12-15 10:47 CT \u2014 manual stop: SLV traded $39.075 > $38.71 HOD anchor at 8:50 CT; caught at the 10:45 check, -$72 (-7.5%) = 1.0R",
+      "timestamp": "2026-12-15T16:47:30.849403+00:00",
+      "cost_basis": 960.0,
+      "pnl": -72.0,
+      "setup": "trend pullback (put)",
+      "grade": "A"
     }
   ]
 }

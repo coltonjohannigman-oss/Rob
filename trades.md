@@ -142,14 +142,15 @@ missing from the stats entirely — see the process note of that date.)
   the first 30 minutes on entries taken before 8:45 CT.
 - **Post-mortem grade:** B (execution). The setup read was fine; the entry was early.
 
+### 14. SLV $39/$35P Jan 15 '27 x6 (put debit spread) — Trend pullback (put) — CLOSED 2026-12-15 ❌ -$72 (-7.5%, 1.0R)
+- Opened 2026-12-14 9:38 AM CT @ $1.60 net ($960). Closed 2026-12-15 10:47 AM CT @ $1.48 net ($888; long $39P 2.36, short $35P 0.88; order 6b216f18). Score V1/S1/C1/RS2/R2 = 7 → A.
+- Exit: manual stop. SLV opened +1.9% and traded $39.075 at 8:50 CT, above the $38.71 high-of-day anchor. The breach was caught at the 10:45 check, not at 8:50, because the price alert only reaches the phone and the agent was not running then. SLV had slipped back to $38.6 by 10:45, so the late exit cost little (≈1R either way).
+- Post-mortem: the setup was borderline from the start. Volume was V1, projecting only ~1.15x the average. The stop sat just 0.38 ADR above entry, inside a normal day's noise for a 3.1%-ADR ETF. One overnight bounce reached it. No breach of the rules: sizing (25% of the cap) and the stop both worked as written. Lesson worth tracking in the pass audit: on a V1 day-1 breakdown, a stop under 0.5 ADR gets hit by noise. Note it; don't change the rule from one trade.
+- Ledger note: the 12/14 open-positions entry said "FOMC this week". That was wrong; the FOMC met 12/8–9.
+
 ## Open positions
 
-**SLV Jan 15 '27 $39/$35 put debit spread x6** — opened 2026-12-14 9:38 AM CT @ $1.60 net ($960; long $39P 2.56, short $35P 0.96; order 6b200d80).
-- Setup: trend pullback, mirrored (SLV $61 → $34.48, 9-session low-volume rally to $42.55 rejected under the declining 50-EMA, broke the 12/11 low $38.51). Score V1/S1/C1/RS2/R2 = 7 → A. Cap $1,347; sized 6 (25%) for the borderline volume and FOMC week.
-- STOP (manual, spreads take no stop orders): SLV above $38.71 (12/14 high of day; Robinhood alert 43b7ccef) OR spread net ≤ ~$1.12 (-30%) → close all at the net mid, no confirmation needed. Cancel the working TP order first (one-order lock).
-- PROFIT: GTC close 3 @ $2.20 (+37.5%, order 6b200d94) working. Then stop on the other 3 to breakeven ($1.60) and GTC the rest at ~$2.85. Target: SLV $34.48 (11/25 low). Close everything by Wed 2027-01-13.
-- Event risk: FOMC this week; a manual stop does not protect against an overnight gap.
-- 12/14 close check (2:40 CT): SLV $37.91, spread $1.695 (+5.9%). Stop not hit (high of day $38.71). 1R = ~$72 at the $38.71 stop, ~$288 at the -30% backstop.
+None (as of 2026-12-15 10:47 AM CT).
 
 (Ledger reconciled to broker 2026-12-11; the $44 gap was closed at the owner's direction.)
 

@@ -58,6 +58,8 @@ Format: **date | ticker | dir | score | blocking gate | price that day | outcome
 - 10/27 | BA | put | 9 | extension limit; DON'T CHASE; price | $168.18 | 11/9 $172.38, range $165-179 — GATE RIGHT
 - 10/23 | CCI | call | 5-6 | counter-regime; brake | $85.97 | broke the $91.45 trigger 11/4, 11/9 $87.83 — GATE RIGHT
 - 10/29 | TENB | call | 7-8 | gap-day rule; extension limit; regime | $51.78 | 11/9 $43.67 (-16%) — GATE RIGHT
+- 12/15 | IWM | put | 7 | reward:risk 0.9x (target 11/20 low too close); extension at limit | $258.75 | (due 12/30)
+- 12/15 | COIN | put | 7 | EXTENSION 2.08 ADR under the 10-EMA | $89.10 | (due 12/30)
 - 10/23 | GMAB | call | 6 | counter-regime; brake; gap-day rule | $43.79 | 10/28 $57.29 (+31%), 11/9 $55.80 — MISSED (B grade; a 2-session flag in RISK-OFF)
 - 11/11 | ZETA | call | 9 | DON'T CHASE (>1 ADR past $35.35); extension ~2 ADR over the 10-EMA; price over the level-2 cap | $37.90 | 12/10 $34.33 (-9%; flag failed, 12/3 high $38.65) — GATE RIGHT
 - 11/11 | REZI | call | 7 | options liquidity: Dec 18 $22.5C OI 2, $20C OI 22; also 3 ADR above its low of day | $22.16 | 12/10 $21.09 (-5%) — GATE RIGHT
@@ -89,6 +91,26 @@ Format: **date | ticker | dir | score | blocking gate | price that day | outcome
   - Gainers: ORCL +10% ($108.5, earnings), ARM +6.8%, CBRS +6.8%, MRVL/ALAB/CRDO/NBIS +4% (a semis bounce). Day-1 gaps are counter-regime for calls, so they're a watch only.
   - Smart Money: none. Leaders Pullback (REGN, AMGN, TLN, CBOE, BIIB, ANF, INSM, DLTR, CLX, BBIO, BRZE, REPL, NCLH, BB): calls are counter-regime (R0), so A max with V2/S2/C2/RS2. None has volume yet.
 - Paper bounce: no new events. BIRK and SYM are open; their day-5 marks are due 12/17.
+- **10:45 AM CT check-in: SLV STOPPED OUT.**
+  - SLV traded $39.075 at 8:50 CT, above the $38.71 anchor. The breach was caught at 10:45; the alert reached only the phone.
+  - Cancelled TP 6b200d94. Closed 6 @ $1.48 net (order 6b216f18): proceeds $888, **−$72 (−7.5%, 1.0R)**.
+  - 4 straight losses → **DRAWDOWN LADDER LEVEL 2**: cap 25% x $3,776 = $944, ONE open position. Ceiling ~$189 stocks / ~$378 ETFs.
+  - The SLV > $38.71 alert (43b7ccef) is now obsolete. The owner can delete it in the app; deletes need the owner's OK.
+- **IWM | PUT | broke $260.89 → low $258.51, now $258.75 | V1 (1.06x 12/14's pace, projecting ~1.2x the average) / S2 / C1 / RS1 / R2 = 7 → A on score, but BLOCKED by R:R.**
+  - Stop at the high of day $261.59 is $2.84 of risk.
+  - The target, the 11/20 low $256.32, is only $2.43 away (0.9x).
+  - EXTENSION is at its limit: 1.97 ADR under the 10-EMA $268.11.
+  - Pass audit.
+- XLK broke $153.46 (low $152.44, now $153.62), but volume is 0.9x 12/14's pace → V0. No trade.
+- **COIN | PUT | breakdown to a new low (broke the 12/7 low $90.32; failed 12/9 rally to $111.72 under the declining 20-EMA) | V1 (15-min volume 1.6x 12/14's pace) / S1 / C1 (crypto selloff, CRCL −7%) / RS2 / R2 = 7 → A on score, BLOCKED by EXTENSION.**
+  - Details: ADR 6.25% ($5.57). Price $89.1 is 2.08 ADR under the 10-EMA $100.66 (limit 2.0). DON'T CHASE is 0.22 ADR, which passes.
+  - Contract checked: Jan 15 $90/$80P spread @ ~$4.35 (44% of width; long Δ−0.46 IV 82% OI 3,792; short OI 1,758). 2 contracts = $870 fits the Level-2 cap.
+  - Pipeline TRIGGER: a weak bounce toward $95–100 (10-EMA) that fails, or a 3-day flag under $94.4 then a break on volume.
+  - INVALIDATION: close above $100.66. Alert set: COIN > $96 (0887f1ec).
+  - Added 2026-12-15.
+- Losers re-scan 10:46: ABSI −35% (18.7x, small cap; extension), PFE −4.7% (0.92x RV, ~3.7 ADR under its 10-EMA; EXTENSION; $159B, a news gap — re-check after the close for a paper-bounce event), CRCL −7.4% (2.4 ADR under the 10-EMA; EXTENSION), COIN (above). Everything else had < 0.8x relative volume.
+- No-trade streak: 0 (SLV 12/14). Ledger $3,776.18 cash, no positions.
+
 
 ### Session 2026-12-14 (Mon, 9:26 AM CT) — regime RISK-OFF (QQQ $648.3 (+1.2%) testing a declining 10-EMA $648.8, under the declining 20-EMA $656.0; SPY $710.3 under $720.3 / $727.4; the 11/20 rally low still holds; 12/10 distribution), ladder LEVEL 1 → cap 35% x $3,848 = $1,347, two positions max, ceiling ~$269 stocks / ~$539 ETFs
 - Breadth: IWM $264.7 and RSP $212.7 both under declining 10/20-EMAs. VIX 22.3 (26.1 on 12/11). FOMC this week (date from the 12/11 note, not re-verified).
