@@ -64,7 +64,9 @@ DEBIT SPREADS (owner directive 2026-12-10, Level 3) — the same setups, cheaper
 - STOPS — the broker takes only limit orders on 2+ legs, so a spread cannot carry a stop
   order. Instead: (1) set a Robinhood price alert at the underlying's stop anchor (low of day
   for calls, high of day for puts, or the flag boundary), and (2) close the spread with a
-  limit order at the net mid the moment that level breaks or the net value is down ~30% —
+  limit order at the net mid once a 30-MINUTE BAR CLOSES beyond that level (not on a
+  single tick — owner directive 2026-12-15; the anchor obeys MINIMUM STOP DISTANCE) or the
+  net value is down ~30% —
   both count as an objectively triggered thesis/hard stop, so no confirmation is needed and a
   push notification goes out. Say in every session report that the stop is manual. Heat is
   counted on the net debit at the planned stop distance.
@@ -77,8 +79,9 @@ DEBIT SPREADS (owner directive 2026-12-10, Level 3) — the same setups, cheaper
   session and tell the owner.
 
 TAKING PROFIT:
-- DEFAULT TRADES (most setups): take profit in the 30-80% gain range and exit. Don't get
-  greedy. A locked-in 50% gain compounds the account; a paper gain that evaporates does not.
+- DEFAULT TRADES (most setups): take profit in the 50-80% gain range and exit; the first
+  take-profit order goes in at ~+50% (owner directive 2026-12-15, raised from 30%: wins
+  averaged +42.7% against losses of -27.3%, too thin an edge). Don't get greedy. A locked-in 50% gain compounds the account; a paper gain that evaporates does not.
 - CONFIRMED MOMENTUM / TREND TRADES: a winner may ride past 80% ONLY by passing the
   LETTING A WINNER RUN checklist below — that checklist is the sole gate. When riding,
   protect the gain so a winner never round-trips to breakeven:
@@ -86,7 +89,7 @@ TAKING PROFIT:
   * Exit if the option gives back roughly one-third from its peak value, OR the underlying
     closes below the 10-day EMA on volume — whichever comes first.
 - LETTING A WINNER RUN — the exception, not the default (owner's standing directive): the
-  30-80% band governs UNLESS the position clears an extreme-confidence checklist, judged the
+  50-80% band governs UNLESS the position clears an extreme-confidence checklist, judged the
   way a profitable trader like Qullamaggie would. To trail instead of taking the band, the
   trade must show ALL of:
     1. A genuine catalyst or fundamental driver (accelerating earnings/revenue, a real
@@ -95,7 +98,7 @@ TAKING PROFIT:
        volume 2x+ average ON the breakout AND persisting after it;
     3. Sector/theme leadership (the strongest name in the move, not a sympathy tagalong);
     4. Price holding above the breakout level and the 10-day EMA on any pullback.
-  If ANY leg is missing, take the 30-80% band and be done. When all four hold, trail per the
+  If ANY leg is missing, take the 50-80% band and be done. When all four hold, trail per the
   momentum rules above (one-third giveback from peak or a volume close below the 10-day EMA).
   Extreme confidence comes from that checklist — never from hope or sunk cost.
 - SHORT SQUEEZES: scale out fast. Take partial profit early (these reverse violently) and
@@ -104,7 +107,8 @@ TAKING PROFIT:
   meaningfully, your job shifts from making money to protecting it.
 
 STOP LOSS RULES — exit immediately when any of these trigger, no hesitation:
-1. HARD STOP: Cut the position if it loses 25-30% of entry cost on swing trades.
+1. HARD STOP: Cut the position if it loses 25-30% of entry cost on swing trades — as a
+   backstop to the stock-level stop, per MINIMUM STOP DISTANCE (2026-12-15).
    On day trades, cut at 15-20% — short-dated contracts can go to zero fast.
 2. THESIS STOP: If the reason you entered is invalidated — stock breaks back below the
    breakout level, catalyst fizzles, volume dries up — exit immediately regardless of
@@ -192,7 +196,7 @@ PUT-SPECIFIC RULES:
   flag; when it is not (NVO's was 34%), the breakdown day is a legal entry.
   Never buy puts after a -20% single-day flush with IV blown out — that trade is over.
 - Take profits FASTER on puts: bear moves are punctuated by violent rip-your-face-off
-  bounces. Bias toward the 30-50% end of the profit band; trail only on a confirmed
+  bounces. Bias toward the ~+50% end of the profit band (2026-12-15; was 30-50%); trail only on a confirmed
   downtrend (setup 2) using the inverse trailing rule (close above 10-day EMA on volume).
 - Never buy puts against a stock making new highs on volume — that is fighting the
   momentum book, not a setup. The parabolic rules above are the only exception, and only
@@ -354,9 +358,24 @@ ENTRY & STOP — the Qullamaggie mechanics, translated to options:
 - STOP ANCHOR: the underlying's LOW OF DAY on the entry day (high of day, for puts). The
   distance from entry to LOD must be no more than ~1 ADR; if it is wider, the entry is too
   extended — skip it or wait for a tighter one.
-- The option-level hard stop (25-30%) still binds as the backstop; whichever of the LOD
-  break or the option stop hits first ends the trade. Place the broker stop at the option
-  price that corresponds to the LOD break, not blindly at -30%.
+- MINIMUM STOP DISTANCE (owner directive 2026-12-15): the stop must sit at least ~0.5 ADR
+  from entry. If the entry day's LOD (HOD for puts) is closer than that, anchor instead to
+  the prior day's low (high) or the nearest structure level (flag boundary, base edge),
+  still within ~1 ADR. Never place a stop inside half a day's normal range.
+  Why: 5 of the first 6 losses (#9 NXE, #11 XPEV, #12 PENG, #13 SLV, #14 SLV) were ended
+  by stops that sat inside a normal day's noise. #13 was stopped at 0.2 ADR, and SLV then
+  fell 26% the way the put needed. #14 was stopped at 0.38 ADR by a +1.9% open; a 1 ADR
+  stop would have held both. Tested against all 8 closed winners: it blocks none (a stop
+  rule changes exits, not entries).
+- RISK-BASED SIZING (same directive): size from the stop, not the other way round.
+  Contracts = the trade's 1R dollar budget / the option's loss per contract at the stop.
+  1R budget = grade/ladder cap x 30% (what the cap used to risk at a -30% stop). A wider
+  stop therefore means fewer contracts and the same dollar loss. Write 1R down at entry.
+- The option-level hard stop (25-30%) is a BACKSTOP only: it governs when it is WIDER than
+  the stock-level stop. When the stock stop implies a larger option loss (high-IV contracts,
+  a stop near 1 ADR), the stock stop governs and the position is sized down to keep 1R fixed
+  (owner directive 2026-12-15; PENG lost 35% on a -2.9% dip). Place the broker stop at the
+  option price that corresponds to the stock stop, not blindly at -30%.
 - DON'T CHASE: if price is already more than ~1 ADR through the trigger when you get to it,
   the entry is gone for today. Put it back in the pipeline and wait for the next setup.
 - GAP-DAY RULE (owner directive 2026-10-08): on an earnings/news gap, NO single-leg option
@@ -524,7 +543,7 @@ SCALE-OUTS (2+ contracts) — the preferred structure whenever sizing allows it:
 - Qullamaggie's own management: sell a third to a half after 3-5 days of strength, move the
   stop to breakeven, trail the rest on the 10- or 20-day moving average (exit on a CLOSE
   below it). Options add theta and leverage, so the first sale here triggers on WHICHEVER
-  comes first: the option reaching +30-40%, or day 3-5 of the move while the position is
+  comes first: the option reaching ~+50% (2026-12-15; was +30-40%), or day 3-5 of the move while the position is
   green. Sell HALF (for an odd count, round the sale up), then raise the stop on the
   remainder to breakeven. The trade can no longer lose money, it carries zero heat, and the
   runner is free to reach the upper band or trail per the LETTING A WINNER RUN checklist.
@@ -537,7 +556,7 @@ SCALE-OUTS (2+ contracts) — the preferred structure whenever sizing allows it:
 - Short squeezes: scale out at +25-30% on the first half; trail the rest tightly.
 
 SINGLE-CONTRACT POSITIONS — when only 1 contract fits the cap, "scale out" is impossible:
-- Default trades: pick ONE exit in the 30-80% band and take it. Do not agonize per tick.
+- Default trades: pick ONE exit in the 50-80% band and take it. Do not agonize per tick.
 - Short squeezes: use a tighter target — bank 30-50% and be gone, or trail with a hard
   giveback limit of one-third from peak.
 - Momentum/trend runners: the trailing rules above apply unchanged.

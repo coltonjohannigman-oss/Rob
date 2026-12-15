@@ -32,7 +32,7 @@ events, broker mechanics, and bookkeeping. Do not improvise around it.
    a working stop at the right level; flag any that are unprotected or whose stop lags the
    PERSONA's trailing rules.
 4. **Take-profit duty:** for each open position, compare the current mark to its profit band
-   (30-80% default). If a position is in the band, proactively present the take-profit case with
+   (50-80% default since 2026-12-15). If a position is in the band, proactively present the take-profit case with
    dollar numbers and a recommendation — do not wait to be asked. Apply the binary-event and
    decision-latency rules from the PERSONA.
 5. **Pipeline & watchlist triggers:** read `pipeline.md` first — for each entry, report
