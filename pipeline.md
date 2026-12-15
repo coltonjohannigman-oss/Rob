@@ -110,6 +110,14 @@ Format: **date | ticker | dir | score | blocking gate | price that day | outcome
   - Added 2026-12-15.
 - Losers re-scan 10:46: ABSI −35% (18.7x, small cap; extension), PFE −4.7% (0.92x RV, ~3.7 ADR under its 10-EMA; EXTENSION; $159B, a news gap — re-check after the close for a paper-bounce event), CRCL −7.4% (2.4 ADR under the 10-EMA; EXTENSION), COIN (above). Everything else had < 0.8x relative volume.
 - No-trade streak: 0 (SLV 12/14). Ledger $3,776.18 cash, no positions.
+- **Owner directive 1:40 PM CT:** stops widened (minimum 0.5 ADR, spreads exit on a 30-min close, risk-based sizing) and first take-profit raised to +50%. Written into brain.py (commit 1ebfa34).
+- **SLV | PUT re-entry watch | trend pullback, mirrored | 1:44 PM CT $38.91 (+3.1%, high of day $39.17) on ~half of 12/14's volume, bouncing toward the declining 10-EMA ~$39.9 (20-EMA $40.9, 50-EMA $44.9); GLD +1.5%.**
+  - TRIGGER: a light-volume tag of $39.5–40 that rejects, then a break of that day's 5-min ORL.
+  - STOP: above the bounce high, 0.5–1 ADR ($0.59–1.17), with a 30-min close rule.
+  - TARGET: $34.48 (11/25 low). INVALIDATION: close > $40 on rising volume.
+  - CONTRACT: Jan 15 $39/$35P, ~$1.42 now; ~6 spreads under the Level-2 cap $944 (1R ≈ $180–200, budget $283).
+  - Alert SLV > $39.50 (8657b46b), set at the owner's request.
+  - Added 2026-12-15.
 
 
 ### Session 2026-12-14 (Mon, 9:26 AM CT) — regime RISK-OFF (QQQ $648.3 (+1.2%) testing a declining 10-EMA $648.8, under the declining 20-EMA $656.0; SPY $710.3 under $720.3 / $727.4; the 11/20 rally low still holds; 12/10 distribution), ladder LEVEL 1 → cap 35% x $3,848 = $1,347, two positions max, ceiling ~$269 stocks / ~$539 ETFs
