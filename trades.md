@@ -150,7 +150,11 @@ missing from the stats entirely — see the process note of that date.)
 
 ## Open positions
 
-None (as of 2026-12-15 10:47 AM CT).
+### COIN $90/$80P Jan 15 '27 x2 (put debit spread) — OPENED 2026-12-16 8:46 AM CT @ $4.40 net ($880)
+- Order 6b22a3fa (agentic, owner-confirmed "Yes place it"); fills long $90P $8.84 / short $80P $4.44.
+- Setup: trend breakdown to a new low (put), below declining 10-EMA $98.79 (1.79 ADR), broke 5-min ORL $87.78 on ~1.5x 12/15 pace. Score V1/S1/C1/RS2/R2 = 7 (A). Ladder Level 2 (one position, cap $944).
+- STOP (primary, underlying): COIN 30-MINUTE CLOSE above $91.60 (~0.5 ADR over entry; alert b9f94160). Net-value backstop −30% (~$3.08) only on the live leg-mid net, at a 30-min close, not in first 15/last 10 min. Est. 1R ≈ $100–120 (budget $283).
+- PROFIT: TP1 GTC close 1 @ $6.60 (+50%, order 6b22a761). Then the other's stop to breakeven, close it $7.00–7.50 or near $80 target. Time stop: close by Wed 2027-01-13.
 
 (Ledger reconciled to broker 2026-12-11; the $44 gap was closed at the owner's direction.)
 

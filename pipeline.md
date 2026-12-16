@@ -98,6 +98,7 @@ Format: **date | ticker | dir | score | blocking gate | price that day | outcome
     - (3) SLV has not reclaimed $38.58 first;
     - (4) DON'T CHASE ≤1 ADR from the 12/15 low $38.30.
   - If the mid is above $1.65, do not chase: report back.
+- **8:40–8:59 CT:** SLV ORL broke ($37.85) but volume 0.76x and mid ~$1.70 > $1.65 cap → NOT executed. COIN broke ORL $87.78 on ~1.5x pace → owner approved; **FILLED 8:46 CT: 2x Jan 15 $90/$80P @ $4.40 ($880)**. TP1 6b22a761 close 1 @ $6.60 GTC placed 8:59. Stop: COIN 30-min close > $91.60 (alert b9f94160). Level 2 = one position: SLV pre-approval superseded (execute trigger deleted). At 8:59 COIN $87.62, net mid ~$4.53.
   - Stop: high of day if ≥$0.59 away, else $38.58, ≤1 ADR; 30-min close rule; price alert at the stop.
   - Profit: GTC close 3 @ ~+50%; then the remainder's stop to breakeven and a GTC at 70–75% of width ($2.80–3.00). Target $34.48. Close by 2027-01-13.
   - Pre-market spread estimate ~$1.69 at SLV $37.86 (leg quotes stale from the 12/15 close).
