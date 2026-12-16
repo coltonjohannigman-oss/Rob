@@ -99,6 +99,10 @@ Format: **date | ticker | dir | score | blocking gate | price that day | outcome
     - (4) DON'T CHASE ≤1 ADR from the 12/15 low $38.30.
   - If the mid is above $1.65, do not chase: report back.
 - **8:40–8:59 CT:** SLV ORL broke ($37.85) but volume 0.76x and mid ~$1.70 > $1.65 cap → NOT executed. COIN broke ORL $87.78 on ~1.5x pace → owner approved; **FILLED 8:46 CT: 2x Jan 15 $90/$80P @ $4.40 ($880)**. TP1 6b22a761 close 1 @ $6.60 GTC placed 8:59. Stop: COIN 30-min close > $91.60 (alert b9f94160). Level 2 = one position: SLV pre-approval superseded (execute trigger deleted). At 8:59 COIN $87.62, net mid ~$4.53.
+- **9:31 CT check:** COIN 30-min closes $87.59 (8:30 bar, high $89.29) and $87.21 (9:00 bar) — well under the $91.60 stop. Net mid $4.525 (+3%). TP1 6b22a761 working.
+  - Tape: SPY $690.95 (+0.3%), QQQ $633.55 (+1.1%), SMH $426.8 (+4.2%, back at its declining 10-EMA ~$427), XLK $154.7 (under 10-EMA $157.1), IWM $256.18 (−0.2%, sitting on the 11/20 low), RSP flat, VIX 24.78. Regime still RISK-OFF; the semis bounce into the 10-EMA is narrow (IWM/RSP not joining).
+  - Crypto complex confirming COIN: MSTR −6.7%, BMNR −4.3%. Silver miners breaking: AG −13.4% on 2.0x RVOL (SLV $37.80).
+  - Scans (pipeline only — Level 2 = one position, filled): Gainers = semis sympathy on 0.1–0.6x RVOL (not EPs). XENE +25.5% on 2.9x RVOL ($53, biotech data gap) → GAP-DAY rule, day-2+ watch only. Leaders Pullback: 12 names, none with a trigger today (INSM/BRZE at 10-EMA on 0.85x/0.75x 5D/50D vol). Losers: AG (silver), RKLB −9% (0.6x), MSTR — no new grade while COIN is open.
   - Stop: high of day if ≥$0.59 away, else $38.58, ≤1 ADR; 30-min close rule; price alert at the stop.
   - Profit: GTC close 3 @ ~+50%; then the remainder's stop to breakeven and a GTC at 70–75% of width ($2.80–3.00). Target $34.48. Close by 2027-01-13.
   - Pre-market spread estimate ~$1.69 at SLV $37.86 (leg quotes stale from the 12/15 close).
