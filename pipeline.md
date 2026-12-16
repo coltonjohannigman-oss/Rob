@@ -104,6 +104,12 @@ Format: **date | ticker | dir | score | blocking gate | price that day | outcome
   - Crypto complex confirming COIN: MSTR −6.7%, BMNR −4.3%. Silver miners breaking: AG −13.4% on 2.0x RVOL (SLV $37.80).
   - Scans (pipeline only — Level 2 = one position, filled): Gainers = semis sympathy on 0.1–0.6x RVOL (not EPs). XENE +25.5% on 2.9x RVOL ($53, biotech data gap) → GAP-DAY rule, day-2+ watch only. Leaders Pullback: 12 names, none with a trigger today (INSM/BRZE at 10-EMA on 0.85x/0.75x 5D/50D vol). Losers: AG (silver), RKLB −9% (0.6x), MSTR — no new grade while COIN is open.
 - **10:31 CT check:** COIN $85.02 (−5.8%); 30-min closes $85.64 / $84.94 (new lows, 0.53M/0.48M). Net mid $5.00 (+13.6%, ~+$120). Stop unchanged at 30-min close > $91.60 (ratchet trigger is ~+50% per brain.py). TP1 $6.60 working. SPY $689.2 / QQQ $629.3 fading off the open; IWM $255.80 now under the 11/20 low $256.32.
+- **12:01 CT:** COIN $85.27, basing $84.73–86.30 on fading volume; net mid $4.98 (+13%). No change.
+- **SESSION END 2:40 CT:**
+  - COIN $86.61 (−4.1%); 30-min closes since noon $85.06 / $86.81 / $86.46 / $86.58 / $87.09 (afternoon bounce with the market, LOD $84.70). Net mid $4.70 (+6.8%, ~+$60). Stop: 30-min close > $91.60, untouched (no net-value action in the last 10 min). TP1 6b22a761 close 1 @ $6.60 GTC working.
+  - Tape turned UP into the close: SPY $697.33 (+1.3%), QQQ $640.73 (+2.3%), IWM $259.12 (+1.0%, reclaimed the 11/20 low), RSP $209.20 (+0.85%), VIX 23.42. Day after the 12/15 distribution day — read the close volume tomorrow. QQQ still under its 10-EMA ~$642 → regime RISK-OFF/CHOP until a reclaim. COIN's RS stays weak (−4.1% vs QQQ +2.3%), the thesis holds; if QQQ reclaims the 10/20-EMAs on volume, tighten COIN management.
+  - SLV $38.16 (−1.1%) recovered off $37.7x; no position (Level 2 = one slot).
+  - 12/17 to-do: COIN stop/TP; BIRK/SYM paper day-5 marks; XENE day-2 look; regime read on the 12/16 close volume.
   - Stop: high of day if ≥$0.59 away, else $38.58, ≤1 ADR; 30-min close rule; price alert at the stop.
   - Profit: GTC close 3 @ ~+50%; then the remainder's stop to breakeven and a GTC at 70–75% of width ($2.80–3.00). Target $34.48. Close by 2027-01-13.
   - Pre-market spread estimate ~$1.69 at SLV $37.86 (leg quotes stale from the 12/15 close).
