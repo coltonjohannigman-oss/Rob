@@ -90,6 +90,17 @@ Format: **date | ticker | dir | score | blocking gate | price that day | outcome
   - **XLK / SMH:** pre-market gap up into the declining 10-EMA (XLK $155.1 vs $157.1; SMH $424.7 vs $427.2). A rejection there is a put setup for later in the day or tomorrow, not at the open.
   - **IWM:** the 11/20 low held. No deeper support in the 90-day chart, so R:R still has no measurable target. Watch only.
 - Paper bounce: BIRK/SYM day-5 marks are due 12/17.
+- **OWNER PRE-APPROVAL (7:45 AM CT, "get them a bit cheaper"):** buy 5 SLV Jan 15 $39/$35 put debit spreads (long ce65f5b4…, short 21899423…).
+  - Limit at the net mid, HARD CAP $1.65 (max $825).
+  - Execute only if ALL hold after 8:45 CT:
+    - (1) the 5-min ORL breaks;
+    - (2) volume is above 12/15's same-window pace;
+    - (3) SLV has not reclaimed $38.58 first;
+    - (4) DON'T CHASE ≤1 ADR from the 12/15 low $38.30.
+  - If the mid is above $1.65, do not chase: report back.
+  - Stop: high of day if ≥$0.59 away, else $38.58, ≤1 ADR; 30-min close rule; price alert at the stop.
+  - Profit: GTC close 3 @ ~+50%; then the remainder's stop to breakeven and a GTC at 70–75% of width ($2.80–3.00). Target $34.48. Close by 2027-01-13.
+  - Pre-market spread estimate ~$1.69 at SLV $37.86 (leg quotes stale from the 12/15 close).
 
 ### Session 2026-12-15 (Tue, 8:40 AM CT) — regime RISK-OFF (QQQ $636.8 (+0.8%) under a declining 10-EMA $645.7 / 20-EMA $653.7; SPY $699.7 under $716.1 / $724.5; 12/14 was a failed bounce at the 10-EMAs but on LOWER volume (QQQ 39.0M vs 55.0M, SPY 51.8M vs 61.2M), so it is not a distribution day; the 11/20 rally low still holds), ladder LEVEL 1 → cap 35% x $3,848 = $1,347, two positions max, ceiling ~$269 stocks / ~$539 ETFs
 - Breadth: IWM $260.9 (12/14 close $260.92, under $262) and RSP $210.4, both under declining 10/20-EMAs. VIX 23.9.
