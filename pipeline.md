@@ -73,6 +73,24 @@ Format: **date | ticker | dir | score | blocking gate | price that day | outcome
 
 ## Active
 
+### Session 2026-12-16 (Wed, 7:39 AM CT, pre-open) — regime RISK-OFF (12/15 close: QQQ $626.5 under a declining 10-EMA $642.2 / 20-EMA $651.1; SPY $688.6 under $711.1 / $721.1). 12/15 was a DISTRIBUTION DAY: SPY −1.3% on 75.8M vs 51.8M, QQQ −0.8% on 42.9M vs 39.0M. IWM $256.57 held the 11/20 low $256.32 (low $256.40), a possible double bottom. Pre-market QQQ +1.4%, SMH +3.7%, XLK +2.0%; metals −2% (SLV $37.74, GLD −2.0%, GDX −2.7%). Ladder LEVEL 2 → cap 25% x $3,776 = $944, ONE position; 1R budget ~$283 (cap x 30%, RISK-BASED SIZING 2026-12-15); ceiling ~$189 stocks / ~$378 ETFs
+- Ledger $3,776.18 vs broker $3,775.65 ($0.53 = fees). No positions, no orders. Stats: 14 closed (matches trades.md), PF 1.81, last-10 PF 1.44.
+- Plans for the open (volume read after ~15 min; pre-market volume is meaningless):
+  - **SLV put (re-entry), first choice.** 12/15 was the weak bounce: +2.2% on 17.6M (0.68x average) to $39.17, stalling under the declining 10-EMA $39.64. Gapping −2.2% pre-market.
+    - TRIGGER: a break of the 5-min ORL after the open, with volume above 12/15's pace.
+    - STOP: today's high of day if ≥0.5 ADR ($0.59) away; otherwise the gap-fill level $38.58 (12/15 close). Must be ≤1 ADR. Spreads exit on a 30-min close.
+    - DON'T CHASE: the 12/15 low $38.30 → $37.74 is 0.48 ADR.
+    - TARGET: $34.48.
+    - CONTRACT: Jan 15 $39/$35P (~$1.65 est.; IV ~50%) x5 (~$825). Est. 1R ≈ $140 at the $38.58 stop, inside the $283 budget.
+  - **COIN put, second choice.** The 10-EMA fell to $98.79, so at $88.84 pre-market it is now 1.79 ADR (EXTENSION passes; it was 2.08).
+    - TRIGGER: a break of the 12/15 low $88.85 / 5-min ORL on volume.
+    - STOP: high of day if ≥0.5 ADR; otherwise the 12/15 high $94.40 (1.0 ADR, at the limit).
+    - CONTRACT: Jan 15 $90/$80P spread (IV ~80%).
+    - Only one position at Level 2, so this goes only if SLV does not trigger.
+  - **XLK / SMH:** pre-market gap up into the declining 10-EMA (XLK $155.1 vs $157.1; SMH $424.7 vs $427.2). A rejection there is a put setup for later in the day or tomorrow, not at the open.
+  - **IWM:** the 11/20 low held. No deeper support in the 90-day chart, so R:R still has no measurable target. Watch only.
+- Paper bounce: BIRK/SYM day-5 marks are due 12/17.
+
 ### Session 2026-12-15 (Tue, 8:40 AM CT) — regime RISK-OFF (QQQ $636.8 (+0.8%) under a declining 10-EMA $645.7 / 20-EMA $653.7; SPY $699.7 under $716.1 / $724.5; 12/14 was a failed bounce at the 10-EMAs but on LOWER volume (QQQ 39.0M vs 55.0M, SPY 51.8M vs 61.2M), so it is not a distribution day; the 11/20 rally low still holds), ladder LEVEL 1 → cap 35% x $3,848 = $1,347, two positions max, ceiling ~$269 stocks / ~$539 ETFs
 - Breadth: IWM $260.9 (12/14 close $260.92, under $262) and RSP $210.4, both under declining 10/20-EMAs. VIX 23.9.
 - **Macro calendar corrected:** the December FOMC was 12/8–9 and November CPI came out 12/10 (Fed and BLS calendars). Both are already past. The "FOMC this week" notes from 12/11 and 12/14 were wrong. No binary-event restriction this week; the next FOMC is 1/26–27.
