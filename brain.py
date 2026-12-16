@@ -68,7 +68,18 @@ DEBIT SPREADS (owner directive 2026-12-10, Level 3) — the same setups, cheaper
   single tick — owner directive 2026-12-15; the anchor obeys MINIMUM STOP DISTANCE) or the
   net value is down ~30% —
   both count as an objectively triggered thesis/hard stop, so no confirmation is needed and a
-  push notification goes out. Say in every session report that the stop is manual. Heat is
+  push notification goes out.
+- SPREAD QUOTES ARE NOISY (owner directive 2026-12-16): a spread's displayed mark jumps
+  with every leg quote, and the legs' bid/ask widens at the open and close. So:
+  * The UNDERLYING price is the primary stop. The -30% net-value backstop counts only on the
+    net mid recomputed from live leg bid/asks (never a stale or one-sided mark), confirmed
+    at a 30-minute bar close, never on a single print.
+  * No stop action on net value alone in the first 15 minutes or the last 10 minutes of the
+    session, when leg spreads are widest. The underlying-price stop still applies then.
+  * Closing orders go in at the net mid and step toward the natural in small increments
+    (a few cents) only if unfilled. Never close at the natural on the first try.
+  * The same caution applies to single legs: judge the option stop on the bid/ask mid, and
+    prefer the stock-level stop wherever the option quote is wide. Say in every session report that the stop is manual. Heat is
   counted on the net debit at the planned stop distance.
 - PROFIT: the working order is a GTC limit to close at ~70-75% of max value (the width), or at
   +60-80% on the debit, whichever comes first. Spreads gain slowly until late in their life;
