@@ -103,6 +103,7 @@ Format: **date | ticker | dir | score | blocking gate | price that day | outcome
   - Tape: SPY $690.95 (+0.3%), QQQ $633.55 (+1.1%), SMH $426.8 (+4.2%, back at its declining 10-EMA ~$427), XLK $154.7 (under 10-EMA $157.1), IWM $256.18 (−0.2%, sitting on the 11/20 low), RSP flat, VIX 24.78. Regime still RISK-OFF; the semis bounce into the 10-EMA is narrow (IWM/RSP not joining).
   - Crypto complex confirming COIN: MSTR −6.7%, BMNR −4.3%. Silver miners breaking: AG −13.4% on 2.0x RVOL (SLV $37.80).
   - Scans (pipeline only — Level 2 = one position, filled): Gainers = semis sympathy on 0.1–0.6x RVOL (not EPs). XENE +25.5% on 2.9x RVOL ($53, biotech data gap) → GAP-DAY rule, day-2+ watch only. Leaders Pullback: 12 names, none with a trigger today (INSM/BRZE at 10-EMA on 0.85x/0.75x 5D/50D vol). Losers: AG (silver), RKLB −9% (0.6x), MSTR — no new grade while COIN is open.
+- **10:31 CT check:** COIN $85.02 (−5.8%); 30-min closes $85.64 / $84.94 (new lows, 0.53M/0.48M). Net mid $5.00 (+13.6%, ~+$120). Stop unchanged at 30-min close > $91.60 (ratchet trigger is ~+50% per brain.py). TP1 $6.60 working. SPY $689.2 / QQQ $629.3 fading off the open; IWM $255.80 now under the 11/20 low $256.32.
   - Stop: high of day if ≥$0.59 away, else $38.58, ≤1 ADR; 30-min close rule; price alert at the stop.
   - Profit: GTC close 3 @ ~+50%; then the remainder's stop to breakeven and a GTC at 70–75% of width ($2.80–3.00). Target $34.48. Close by 2027-01-13.
   - Pre-market spread estimate ~$1.69 at SLV $37.86 (leg quotes stale from the 12/15 close).
