@@ -146,6 +146,23 @@ Format: **date | ticker | dir | score | blocking gate | price that day | outcome
   - Losers: the same names, plus SPOT −4.7% on 1.5x (over the ceiling). Nothing new.
   - No trade (closest: BBIO, VOLUME gate).
 
+- **SESSION END 2:40 CT (flat; no trades today after the COIN stop):**
+  - **PROVISIONAL FOLLOW-THROUGH DAY (PERSONA: TURNS).** QQQ $665.33 (+4.1%), SPY $717.49 (+3.1%), and the 11/20 rally low was never undercut, so this is day 4+ of the attempt.
+    - Same-window volume (9:00–2:00 CT hourly bars) ran ABOVE 12/16: SPY 14.6M vs 13.4M (+9%), QQQ 11.8M vs 11.2M (+6%).
+    - Confirm on the official close volume tomorrow. 12/16's last hour was heavy (SPY 4.86M), so the margin is thin.
+    - If confirmed, the regime scores CHOP with calls R1 → permission to buy LEADERS that break out (BBIO, NTSK) on volume. It is not an index buy signal.
+    - An undercut of the 11/20 low cancels it.
+  - IWM $264.47 (+2.3%) is back at its 10-EMA. RSP +1.6%. VIX 20.25.
+  - Pipeline closes into the bell: BBIO $91.29 (flat; failed at $92.86 HOD, never confirmed on volume). NTSK $36.09. XENE $55.57 (holding above the gap-day high $55.44 into its close; day-3 flag watch).
+  - Paper day-5 marks, at 2:40 CT prices (~20 min before the close): BIRK $25.98 (+3.9%), SYM $32.62 (+2.0%).
+  - Consecutive no-trade sessions: 1.
+  - 12/18 to-do:
+    - Confirm the FTD on the close volume.
+    - Volume-pace watch on the BBIO $92.75 and NTSK $37.70 breakouts; alerts 34cad6a4 and 1278d34a are set.
+    - XENE flag.
+    - WOLF day 2.
+    - Refresh scan_data and rerun chartscan.
+
 ### Session 2026-12-15 (Tue, 8:40 AM CT) — regime RISK-OFF (QQQ $636.8 (+0.8%) under a declining 10-EMA $645.7 / 20-EMA $653.7; SPY $699.7 under $716.1 / $724.5; 12/14 was a failed bounce at the 10-EMAs but on LOWER volume (QQQ 39.0M vs 55.0M, SPY 51.8M vs 61.2M), so it is not a distribution day; the 11/20 rally low still holds), ladder LEVEL 1 → cap 35% x $3,848 = $1,347, two positions max, ceiling ~$269 stocks / ~$539 ETFs
 - Breadth: IWM $260.9 (12/14 close $260.92, under $262) and RSP $210.4, both under declining 10/20-EMAs. VIX 23.9.
 - **Macro calendar corrected:** the December FOMC was 12/8–9 and November CPI came out 12/10 (Fed and BLS calendars). Both are already past. The "FOMC this week" notes from 12/11 and 12/14 were wrong. No binary-event restriction this week; the next FOMC is 1/26–27.
