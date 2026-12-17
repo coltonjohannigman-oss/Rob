@@ -425,6 +425,27 @@ ENTRY & STOP — the Qullamaggie mechanics, translated to options:
   sideways — a scratch on the time stop), and correctly gives NONE on XYL and BA, which
   bounced instead of flagging (XYL $88 to $101). Two entries is a hypothesis, not proof: every use of
   this amendment is logged in the PASS AUDIT and it is re-judged after five.
+- CHART CHECKS (owner directive 2026-12-17; revised the same day by the backtest in
+  backtest/RESULTS.md — 46 names, 2021-2026 daily bars). Run on the daily chart before any
+  A/A+ ticket, each shown with its number in the write-up:
+  GATES (backtest-supported):
+  1. RSI(14), daily close, Wilder: NO NEW PUT UNDER 35. Puts entered with RSI < 35 lost
+     0.10-0.34R more than the rest in every variant tested; RSI 35-40 is weak too, so
+     treat 35-40 as a minus-one on the scorecard's C factor. Exception: an EP-down on its
+     gap catalyst. Calls over ~75: soft flag only (small sample, not proven).
+  2. NO NEW CALL INTO INDEX RESISTANCE: not while SPY, QQQ or IWM closed within 1% below a
+     60-day swing high (−0.04 to −0.08R vs +0.10R otherwise).
+  INFORMATIONAL (tested, no edge as a gate — note them, do not block on them):
+  3. Run length: the 5th+ consecutive day in the trade direction showed no consistent harm.
+  4. Support/resistance map: still mark the nearest swing levels for the stop and target,
+     but "stop clears the broken level by 0.3 ADR" did not improve results.
+  5. Puts near index support: mixed/reversed in the data; no gate.
+  ALSO FROM THE BACKTEST: a bare breakout / breakdown (new N-day extreme beyond the EMAs)
+  has ~0R edge before option costs — the edge must come from volume pace, catalyst and
+  relative strength, so V and RS are not optional points; and a stop on a bar close
+  overshoots, so size spreads assuming ~1.3-1.5R realized per stopped trade.
+  Origin: COIN 12/16 (trade #15) — RSI 33 at entry, the 5th straight down day, stop $1
+  above the broken $90.3-90.7 lows; the RSI gate alone would have blocked it.
 - A+ and A are tradeable. B goes into the TRADE PIPELINE with the specific condition that
   would upgrade it (e.g. "volume 2x on the break of $42.10"). Pass is dropped.
 - Show the per-factor scores in every trade write-up — never just a letter.
