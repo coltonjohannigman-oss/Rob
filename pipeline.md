@@ -73,6 +73,14 @@ Format: **date | ticker | dir | score | blocking gate | price that day | outcome
 
 ## Active
 
+### Session 2026-12-17 (Thu, 7:25 AM CT, pre-open) — regime RISK-OFF at the 12/16 close (QQQ $638.94 under a declining 10-EMA $641.62 / 20-EMA $649.96; SPY $696.15 under $708.39 / $718.71; IWM $258.54 under $264.66 / $268.07; RSP $208.96 under $212.75 / $214.54). Pre-market QQQ $650.4 (+1.8%) is above its 10-EMA and at its 20-EMA; SPY $704.5 (+1.2%) still under its 10-EMA; SMH +3.4%. A close above both QQQ EMAs on volume above 12/16's 49.7M would count as a follow-through day (regime → CHOP). Ladder LEVEL 2 (4 straight losses, last 12/15) → cap 25% x $3,776 = $944, ONE position (COIN holds it); ceiling ~$189 stocks / ~$378 ETFs
+- Ledger $2,896.18 cash + $880 open = $3,776.18. Broker cash $2,895.55 ($0.63 = fees). Stats: 14 closed (matches trades.md), PF 1.81, last-10 PF 1.44, losing streak 4.
+- **COIN 2x Jan 15 $90/$80P (cost $4.40).** 12/16 close net $9.825 − $5.075 = $4.75 (+8%). Pre-market COIN $90.70 (+4.8%, BTC +1.2% to ~$45.5k), 0.17 ADR under the $91.60 stop. ADR $5.42 (6.3%). Estimated net at $90.70 ≈ $3.95 (−10%); leg quotes are stale until the open.
+  - STOP (manual, spread): a 30-min bar CLOSE above $91.60. The first bar that can trigger it closes at 9:00 CT. No net-value action before 8:45 CT. Alerts b9f94160 (> $91.60) and 0887f1ec (> $96) are live.
+  - TP1 6b22a761 (close 1 @ $6.60 GTC) is working. Not in the profit band. Time stop: day 2 of 5.
+  - Check-ins armed at :01/:31 past each hour, 9:01 AM–2:31 PM CT.
+- Pipeline (pre-market, no grades — volume unreadable): SLV $39.41 (+3.0%) is bouncing into the $39.5–40 re-entry zone (declining 10-EMA ~$39.6), alert 8657b46b at $39.50; it can only trade if the COIN slot frees. XLK $160.4 is above its 10-EMA (~$157): the put watch is void unless it rolls back under $153.46. IWM $260.4 is back above the 11/20 low. XENE day-2 look and GME/SYM after the open.
+
 ### Session 2026-12-16 (Wed, 7:39 AM CT, pre-open) — regime RISK-OFF (12/15 close: QQQ $626.5 under a declining 10-EMA $642.2 / 20-EMA $651.1; SPY $688.6 under $711.1 / $721.1). 12/15 was a DISTRIBUTION DAY: SPY −1.3% on 75.8M vs 51.8M, QQQ −0.8% on 42.9M vs 39.0M. IWM $256.57 held the 11/20 low $256.32 (low $256.40), a possible double bottom. Pre-market QQQ +1.4%, SMH +3.7%, XLK +2.0%; metals −2% (SLV $37.74, GLD −2.0%, GDX −2.7%). Ladder LEVEL 2 → cap 25% x $3,776 = $944, ONE position; 1R budget ~$283 (cap x 30%, RISK-BASED SIZING 2026-12-15); ceiling ~$189 stocks / ~$378 ETFs
 - Ledger $3,776.18 vs broker $3,775.65 ($0.53 = fees). No positions, no orders. Stats: 14 closed (matches trades.md), PF 1.81, last-10 PF 1.44.
 - Plans for the open (volume read after ~15 min; pre-market volume is meaningless):
