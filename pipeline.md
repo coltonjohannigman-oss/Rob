@@ -110,6 +110,12 @@ Format: **date | ticker | dir | score | blocking gate | price that day | outcome
   - Tape turned UP into the close: SPY $697.33 (+1.3%), QQQ $640.73 (+2.3%), IWM $259.12 (+1.0%, reclaimed the 11/20 low), RSP $209.20 (+0.85%), VIX 23.42. Day after the 12/15 distribution day — read the close volume tomorrow. QQQ still under its 10-EMA ~$642 → regime RISK-OFF/CHOP until a reclaim. COIN's RS stays weak (−4.1% vs QQQ +2.3%), the thesis holds; if QQQ reclaims the 10/20-EMAs on volume, tighten COIN management.
   - SLV $38.16 (−1.1%) recovered off $37.7x; no position (Level 2 = one slot).
   - 12/17 to-do: COIN stop/TP; BIRK/SYM paper day-5 marks; XENE day-2 look; regime read on the 12/16 close volume.
+
+### Session 2026-12-17 (Thu) — regime turning up: 12/16 SPY +1.1% on 64.9M (< 75.8M, NOT distribution), QQQ +2.0% to $638.94. 12/17 gap-up: SPY ~$712 (+2.3%), QQQ ~$659 (+3.2%, back above its 10-EMA ~$642, near the 20-EMA), IWM $263 (+1.8%), VIX 21.7. Ledger $2,896.18 vs broker $2,895.55 pre-exit ($0.63 = fees).
+- **COIN STOPPED OUT 10:01 CT.** 30-min closes: $91.05 (8:30 bar), $90.88 (9:00 bar, $92.50 spike rejected), **$91.92** (9:30 bar) > $91.60. TP1 cancelled (confirmed), 2x closed @ $3.66 net ($732, order 6b240746). −$148 (−16.8%). Trade #15 in trades.md.
+- Ledger now $3,628.18, realized +$109.82, 15 closed 8W/7L, PF 1.24, losing streak 5 → ladder Level 2 (25% cap = ~$907, one position).
+- Regime read: a 2-day reversal off the 11/20-low area with QQQ reclaiming its 10-EMA. If the 12/17 close is strong on volume above 12/16's, that is a rally attempt or follow-through: stop pressing puts and go back to long setups only on A grades.
+- BIRK/SYM paper day-5 marks at the close (BIRK $25.35 / entry $25.01; SYM $31.50 / $31.96 at 8:40 CT).
   - Stop: high of day if ≥$0.59 away, else $38.58, ≤1 ADR; 30-min close rule; price alert at the stop.
   - Profit: GTC close 3 @ ~+50%; then the remainder's stop to breakeven and a GTC at 70–75% of width ($2.80–3.00). Target $34.48. Close by 2027-01-13.
   - Pre-market spread estimate ~$1.69 at SLV $37.86 (leg quotes stale from the 12/15 close).

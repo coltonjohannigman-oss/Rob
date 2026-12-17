@@ -148,13 +148,15 @@ missing from the stats entirely — see the process note of that date.)
 - Post-mortem: the setup was borderline from the start. Volume was V1, projecting only ~1.15x the average. The stop sat just 0.38 ADR above entry, inside a normal day's noise for a 3.1%-ADR ETF. One overnight bounce reached it. No breach of the rules: sizing (25% of the cap) and the stop both worked as written. Lesson worth tracking in the pass audit: on a V1 day-1 breakdown, a stop under 0.5 ADR gets hit by noise. Note it; don't change the rule from one trade.
 - Ledger note: the 12/14 open-positions entry said "FOMC this week". That was wrong; the FOMC met 12/8–9.
 
+### 15. COIN $90/$80P Jan 15 '27 x2 (put debit spread) — Trend breakdown (put) — CLOSED 2026-12-17 ❌ -$148 (-16.8%, ~1.3R)
+- Opened 2026-12-16 8:46 AM CT @ $4.40 net ($880; long $90P 8.84 / short $80P 4.44; order 6b22a3fa). Closed 2026-12-17 10:01 AM CT @ $3.66 net ($732; long 7.01 / short 3.35; order 6b240746, filled at the net mid). Score V1/S1/C1/RS2/R2 = 7 → A.
+- Exit: underlying stop. COIN's 30-min bar (9:30–10:00 CT) closed $91.92, above the $91.60 anchor. Earlier bars had closed $91.05 and $90.88, and a $92.50 spike reverted without a close. The 30-min-close rule filtered that spike as designed and still exited on the real break. TP1 6b22a761 was cancelled first (confirmed), then the close filled at the mid in seconds.
+- The trade worked for a day: COIN went to $84.70 (spread mid $5.00, +14%) on 12/16. Then the market reversed hard. 12/16 closed +1.1% on lighter volume (not distribution). 12/17 gapped up (SPY +2.3%, QQQ +3.2%, back above its 10-EMA), and COIN rallied 6% with it.
+- Post-mortem: the rules were followed (entry trigger, risk-based size, stop at ~0.5 ADR on a 30-min close). The loss came from the regime turning, one day after a distribution day, in a market already 3+ weeks into its decline. 1R came in ~$148 vs the ~$100–120 estimate. The estimate was too optimistic: COIN moved $4.22 from fill to stop-bar close and the spread lost $0.74 (~0.18 net delta), i.e. ~$140 at exactly $91.60 plus a $0.32 overshoot on the bar close. Lesson worth tracking: estimate spread 1R from the net delta at entry × distance to the anchor, not a guess. Losing streak now 5 (drawdown ladder Level 2 continues).
+
 ## Open positions
 
-### COIN $90/$80P Jan 15 '27 x2 (put debit spread) — OPENED 2026-12-16 8:46 AM CT @ $4.40 net ($880)
-- Order 6b22a3fa (agentic, owner-confirmed "Yes place it"); fills long $90P $8.84 / short $80P $4.44.
-- Setup: trend breakdown to a new low (put), below declining 10-EMA $98.79 (1.79 ADR), broke 5-min ORL $87.78 on ~1.5x 12/15 pace. Score V1/S1/C1/RS2/R2 = 7 (A). Ladder Level 2 (one position, cap $944).
-- STOP (primary, underlying): COIN 30-MINUTE CLOSE above $91.60 (~0.5 ADR over entry; alert b9f94160). Net-value backstop −30% (~$3.08) only on the live leg-mid net, at a 30-min close, not in first 15/last 10 min. Est. 1R ≈ $100–120 (budget $283).
-- PROFIT: TP1 GTC close 1 @ $6.60 (+50%, order 6b22a761). Then the other's stop to breakeven, close it $7.00–7.50 or near $80 target. Time stop: close by Wed 2027-01-13.
+None (as of 2026-12-17 10:02 AM CT).
 
 (Ledger reconciled to broker 2026-12-11; the $44 gap was closed at the owner's direction.)
 
