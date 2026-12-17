@@ -137,6 +137,15 @@ Format: **date | ticker | dir | score | blocking gate | price that day | outcome
   - Smart Money: mostly small caps with RVOL < 1x; nothing actionable. Losers: MLKN −23% (0.76x). The market is UP, so no paper-bounce event qualifies.
   - **No trade.** Closest: BBIO, stopped by the VOLUME gate (1.29x pace, needs ≥1.5x, 2x for an A). Consecutive no-trade sessions: 1.
 
+- **12:30 CT midday check (flat, no working orders):**
+  - The rally is extending. SPY $717.60 (+3.1%) is still just under its 20-EMA $718.5. QQQ $665.29 (+4.1%). IWM $264.70 (+2.4%) is back above its 10-EMA. RSP +1.6%, VIX 20.47. Regime CHOP, leaning RISK-ON; the close decides.
+  - **BBIO** $91.80: faded off the $92.75 high, and the volume pace fell to ~1.0x. Not triggered; alert stays.
+  - **NTSK** $36.36: under the $37.70 trigger.
+  - **XENE day 2** $55.72 (+5.4%): above the gap-day high $55.44 (HOD $56.40), and the gap holds (low $53.71 > $51.16). But volume is ~0.84M by 12:30, on pace for ~1.0x the ex-gap average → V0 (an EP needs 2x). S1: no pullback or flag yet. PASS for today; it stays on the day-2+ watch for a flag.
+  - **CHTR** +1.8% to $175.55, but at 0.3x pace → V0.
+  - Losers: the same names, plus SPOT −4.7% on 1.5x (over the ceiling). Nothing new.
+  - No trade (closest: BBIO, VOLUME gate).
+
 ### Session 2026-12-15 (Tue, 8:40 AM CT) — regime RISK-OFF (QQQ $636.8 (+0.8%) under a declining 10-EMA $645.7 / 20-EMA $653.7; SPY $699.7 under $716.1 / $724.5; 12/14 was a failed bounce at the 10-EMAs but on LOWER volume (QQQ 39.0M vs 55.0M, SPY 51.8M vs 61.2M), so it is not a distribution day; the 11/20 rally low still holds), ladder LEVEL 1 → cap 35% x $3,848 = $1,347, two positions max, ceiling ~$269 stocks / ~$539 ETFs
 - Breadth: IWM $260.9 (12/14 close $260.92, under $262) and RSP $210.4, both under declining 10/20-EMAs. VIX 23.9.
 - **Macro calendar corrected:** the December FOMC was 12/8–9 and November CPI came out 12/10 (Fed and BLS calendars). Both are already past. The "FOMC this week" notes from 12/11 and 12/14 were wrong. No binary-event restriction this week; the next FOMC is 1/26–27.
