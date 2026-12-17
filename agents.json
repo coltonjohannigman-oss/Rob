@@ -3,7 +3,7 @@
     "b7763d77": {
       "id": "b7763d77",
       "name": "Robbin",
-      "balance": 3628.18,
+      "balance": 3627.43,
       "created_at": "2026-06-29T13:45:01.387963+00:00",
       "spent": 0.0,
       "realized_pnl": 109.81999999999994
@@ -382,6 +382,14 @@
       "pnl": -148.0,
       "setup": "trend breakdown (put)",
       "grade": "A"
+    },
+    {
+      "id": "fee12171",
+      "agent_id": "b7763d77",
+      "amount": -0.75,
+      "type": "debit",
+      "note": "Reconcile to broker cash $3,627.43 (2026-12-17 11:31 CT): $0.75 regulatory/exchange fees on the COIN spread close (4 legs). Funding adjustment per owner rule 'match the broker'.",
+      "timestamp": "2026-12-17T17:32:00+00:00"
     }
   ]
 }

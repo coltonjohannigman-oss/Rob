@@ -120,6 +120,23 @@ Format: **date | ticker | dir | score | blocking gate | price that day | outcome
   - Profit: GTC close 3 @ ~+50%; then the remainder's stop to breakeven and a GTC at 70–75% of width ($2.80–3.00). Target $34.48. Close by 2027-01-13.
   - Pre-market spread estimate ~$1.69 at SLV $37.86 (leg quotes stale from the 12/15 close).
 
+- **/trade 11:31 CT (flat, first session using the CHART SCAN):**
+  - Ledger trued up −$0.75 (COIN-close fees) → $3,627.43 = broker. Stats 15 closed (= trades.md), ladder Level 2.
+  - Regime **CHOP, turning up**: QQQ $663.51 (+3.8%) above its 10-EMA $645.6 and 20-EMA $651.3, below its 50-EMA $671.7. SPY $715.75 (+2.8%) above its 10-EMA $709.7, under its 20-EMA $718.5. IWM $264.28 (+2.2%) just under its 10-EMA $264.6. RSP +1.5%, VIX 20.71. Rally attempt day 2 off the 12/15 low (a follow-through is possible from day 4). No index within 1% of its 60-day high.
+  - Cap 25% x $3,627 = **$907**, ONE position; ceiling ~$181 stocks / ~$363 ETFs.
+  - Chart scan: 18 rows, 12 of them counter-regime puts. With-regime calls graded below. No earnings within 31 days for any of them.
+    - **BBIO, B (pipeline).** Base breakout under the 20-day high $92.37 / today's high $92.75; 52-week high $93.42. V0 (pace 1.29x < 1.5x) / S2 (+38% in 3 months, 8-day base with higher lows and drying volume) / C0 / RS2 / R1 = 5.
+      - Upgrade trigger: break of **$92.75 on ≥2x pace** → V2 = 7 (A).
+      - Stop: below the base, ~$89.9 (1 ADR = $2.89).
+      - Alert 34cad6a4 at > $92.75.
+    - **NTSK, B (pipeline).** Base under its 52-week high $37.70; now $36.33, +111% RS. Upgrade: break of $37.70 on ≥2x pace. Stop ~$35.3. ADR 6.6%; IV likely high → spread. Alert 1278d34a at > $37.70.
+    - **IBN, B.** First pullback to the 10-EMA on quiet volume (0.5–0.8x); trigger-day pace 1.15x. V1 / S2 / C0 / RS2 / R1 = 6. Trigger: reclaim $37.02. Low ADR (1.9%) and thin options (~5k/day): options R:R marginal. Watch only.
+    - TENB, EIX: pace near 1x and low RS today → no grade.
+  - Leaders Pullback (14 names): S and CHTR are lagging today's rally (+0.6% / +0.5% vs QQQ +3.8%), V1 → no grade. REGN and ANF are over the ceiling. INSM and BRZE are pinned (deal arb).
+  - Gainers: WOLF +36% on 3.5x RVOL ($29.38, $1.2B) → GAP-DAY rule, day-2+ watch. MRNA +22% on 3.8x is over the ceiling ($269). XENE day 2: inside day at $54.77; the gap holds, watch for a flag.
+  - Smart Money: mostly small caps with RVOL < 1x; nothing actionable. Losers: MLKN −23% (0.76x). The market is UP, so no paper-bounce event qualifies.
+  - **No trade.** Closest: BBIO, stopped by the VOLUME gate (1.29x pace, needs ≥1.5x, 2x for an A). Consecutive no-trade sessions: 1.
+
 ### Session 2026-12-15 (Tue, 8:40 AM CT) — regime RISK-OFF (QQQ $636.8 (+0.8%) under a declining 10-EMA $645.7 / 20-EMA $653.7; SPY $699.7 under $716.1 / $724.5; 12/14 was a failed bounce at the 10-EMAs but on LOWER volume (QQQ 39.0M vs 55.0M, SPY 51.8M vs 61.2M), so it is not a distribution day; the 11/20 rally low still holds), ladder LEVEL 1 → cap 35% x $3,848 = $1,347, two positions max, ceiling ~$269 stocks / ~$539 ETFs
 - Breadth: IWM $260.9 (12/14 close $260.92, under $262) and RSP $210.4, both under declining 10/20-EMAs. VIX 23.9.
 - **Macro calendar corrected:** the December FOMC was 12/8–9 and November CPI came out 12/10 (Fed and BLS calendars). Both are already past. The "FOMC this week" notes from 12/11 and 12/14 were wrong. No binary-event restriction this week; the next FOMC is 1/26–27.
