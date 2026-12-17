@@ -100,6 +100,16 @@ def market_flags(index_data):
     return flags
 
 
+def rel_strength(bars, prev, qqq_c, qqq_dates, qqq_pos, n=63):
+    """Stock's n-day return minus QQQ's over the same dates (None if unavailable)."""
+    if prev < n:
+        return None
+    d0, d1 = bars[prev - n]["date"], bars[prev]["date"]
+    if d0 not in qqq_c or d1 not in qqq_c:
+        return None
+    return (bars[prev]["c"] / bars[prev - n]["c"]) - (qqq_c[d1] / qqq_c[d0])
+
+
 def run(args):
     files = sorted(glob.glob(os.path.join(HERE, "data", "*.csv")))
     data = {os.path.basename(f)[:-4]: load(f) for f in files}
@@ -113,6 +123,9 @@ def run(args):
             up = bq["c"] > qp["e10"][k] and bq["c"] > qp["e20"][k]
             dn = bq["c"] < qp["e10"][k] and bq["c"] < qp["e20"][k]
             regime[bq["date"]] = "on" if up else "off" if dn else "chop"
+    qqq_c = {bq["date"]: bq["c"] for bq in data.get("QQQ", [])}
+    qqq_dates = [bq["date"] for bq in data.get("QQQ", [])]
+    qqq_pos = {d: k for k, d in enumerate(qqq_dates)}
     trades = []
     for sym, bars in data.items():
         p = prep(bars)
@@ -128,12 +141,25 @@ def run(args):
             b = bars[i]
             vol_ok = b["v"] >= args.vol * p["vavg"][i]
             side = None
-            if (p["e10"][prev] < p["e20"][prev] and bars[prev]["c"] < p["e10"][prev]
-                    and b["l"] < lo_n and vol_ok):
-                side, entry = "put", min(lo_n, b["o"])
-            elif (p["e10"][prev] > p["e20"][prev] and bars[prev]["c"] > p["e10"][prev]
-                    and b["h"] > hi_n and vol_ok):
-                side, entry = "call", max(hi_n, b["o"])
+            if args.setup == "breakout":
+                if (p["e10"][prev] < p["e20"][prev] and bars[prev]["c"] < p["e10"][prev]
+                        and b["l"] < lo_n and vol_ok):
+                    side, entry = "put", min(lo_n, b["o"])
+                elif (p["e10"][prev] > p["e20"][prev] and bars[prev]["c"] > p["e10"][prev]
+                        and b["h"] > hi_n and vol_ok):
+                    side, entry = "call", max(hi_n, b["o"])
+            else:  # pullback: leader dips into the rising 10-EMA / laggard bounces into the falling one
+                pb = bars[prev]
+                chg63 = pb["c"] / bars[prev - 63]["c"] - 1 if prev >= 63 else 0
+                light = mean(x["v"] for x in bars[prev - 2:prev + 1]) < p["vavg"][prev]
+                if (p["e10"][prev] > p["e20"][prev] and pb["c"] > p["e20"][prev]
+                        and pb["l"] <= p["e10"][prev] + 0.5 * adr and chg63 >= args.trend
+                        and light and b["h"] > pb["h"]):
+                    side, entry = "call", max(pb["h"], b["o"])
+                elif (p["e10"][prev] < p["e20"][prev] and pb["c"] < p["e20"][prev]
+                        and pb["h"] >= p["e10"][prev] - 0.5 * adr and chg63 <= -args.trend
+                        and light and b["l"] < pb["l"]):
+                    side, entry = "put", min(pb["l"], b["o"])
             if not side:
                 i += 1
                 continue
@@ -178,7 +204,8 @@ def run(args):
             trades.append(dict(sym=sym, date=b["date"], side=side, R=R, why=why, rsi=r_, run=run_len,
                                f_rsi=f_rsi, f_run=f_run, f_level=f_level, f_mkt=f_mkt,
                                days=exit_i - i + 1, ext=ext,
-                               regime=regime.get(bars[prev]["date"], "?")))
+                               regime=regime.get(bars[prev]["date"], "?"),
+                               rs=rel_strength(bars, prev, qqq_c, qqq_dates, qqq_pos)))
             i = exit_i + 1  # one position per symbol at a time
     return trades
 
@@ -195,6 +222,7 @@ def summarize(ts, label):
 
 
 def report(trades, args):
+    print(f"SETUP: {args.setup}")
     print(f"Params: stop {args.stop} ADR on daily close | target {args.target}R | breakout of "
           f"{args.lookback}-day extreme | volume >= {args.vol}x | time stop {args.days} sessions")
     for side in ("put", "call"):
@@ -214,6 +242,12 @@ def report(trades, args):
         for lo_, hi_ in ((0, 30), (30, 35), (35, 40), (40, 50), (50, 60), (60, 70), (70, 75), (75, 101)):
             print(summarize([t for t in ts if t["rsi"] is not None and lo_ <= t["rsi"] < hi_],
                             f"  RSI {lo_}-{hi_}"))
+        rs_ts = sorted([t for t in ts if t["rs"] is not None], key=lambda t: t["rs"])
+        q = len(rs_ts) // 5
+        for qi in range(5):
+            chunk = rs_ts[qi * q:(qi + 1) * q] if qi < 4 else rs_ts[4 * q:]
+            if chunk:
+                print(summarize(chunk, f"  RS quintile {qi + 1} ({chunk[0]['rs']:+.0%}..{chunk[-1]['rs']:+.0%})"))
         by = {}
         for t in ts:
             by.setdefault(t["date"][:4], []).append(t)
@@ -229,6 +263,8 @@ if __name__ == "__main__":
     ap.add_argument("--vol", type=float, default=1.2, help="day volume vs 20-day avg")
     ap.add_argument("--days", type=int, default=15, help="time stop in sessions")
     ap.add_argument("--csv", help="write every trade to this CSV")
+    ap.add_argument("--setup", default="breakout", choices=["breakout", "pullback"])
+    ap.add_argument("--trend", type=float, default=0.15, help="pullback: min 63-day move (leader/laggard)")
     a = ap.parse_args()
     tr = run(a)
     report(tr, a)

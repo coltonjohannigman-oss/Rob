@@ -38,8 +38,35 @@ A plain "new low under the EMAs" put is a coin flip before costs. After option c
 
 **Stops:** with a stop on the daily close at 0.5 ADR, the average loss was ~1.9R. The close overshoots the planned stop by ~1.4R on average. The live 30-min close overshoots less (COIN #15: 1.3R), but sizing should assume about **1.3–1.5R realized per stopped trade** for spreads.
 
+## Pullback setup and relative strength (added 2026-12-17)
+- `--setup pullback` (rising/falling 10-20 EMA, pullback into it on lighter volume, entry on the reclaim/rejection; no volume filter): **puts −0.06R, calls −0.04R**. A bare pullback has no edge either.
+- RS vs QQQ (63-day return difference), split into quintiles: **no monotonic edge** in either direction. On its own, RS does not rescue a daily pattern. It stays a scorecard factor, not a filter.
+
+## Chart scanner (`chartscan.py`) — using the chart to FIND trades
+Owner directive 2026-12-17. On the latest bar of `backtest/scan_data` (1 year of daily bars for the 110 symbols in `scan_universe.txt`, plus a provisional bar for today), it lists:
+- CALL pullbacks to the rising 10/20 EMA
+- CALL tight bases under resistance
+- PUT bounces into the falling 10/20 EMA
+- PUT bases over support
+
+Each row has a trigger, a structural stop (0.5–1 ADR) and a swing-level target (3R if there is none).
+
+It applies the CHART CHECKS gates: RSI<35 puts, EXT >2 ADR, R:R <2, calls into index resistance. It also adds two flags:
+- `vs-regime`: puts in RISK-ON, calls in RISK-OFF.
+- `PINNED`: 5-day range under 1% (deal arb).
+
+Given the results above, its output is a **candidate list**, never a signal. Every row still needs volume pace, catalyst, RS and the SETUP SCORECARD.
+
+Refresh:
+1. `get_equity_historicals` for the two batches in `scan_universe.txt`, one year, daily.
+2. `python backtest/extract.py --out backtest/scan_data <dumps>`.
+3. Pull 30-min bars for today, then `extract.py --out backtest/scan_data --today <dump>`.
+4. `python backtest/chartscan.py --ceiling-stock <cap/5> --ceiling-etf <cap/2.5>`.
+
+`scan_data/` is git-ignored because it is rebuilt every session.
+
 ## Next steps (not done yet)
 1. **Intraday volume pace:** use 5-min bars to model the opening-range trigger and the first-hour volume pace without lookahead. 5-min data is capped at ~12 weeks per call, so pull in pieces.
-2. **Relative strength filter:** stock vs QQQ over 20/60 days. RS is the scorecard factor most likely to carry the edge.
+2. **Relative strength:** done for the 63-day quintiles (no edge alone). Still to do: RS *combined* with the volume pace.
 3. **Leaders-pullback calls** (the primary call funnel) and the gap/EP rules.
 4. **Option costs:** a spread-cost and theta haircut per trade.

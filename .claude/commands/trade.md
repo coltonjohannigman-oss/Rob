@@ -45,7 +45,10 @@ events, broker mechanics, and bookkeeping. Do not improvise around it.
    are scored on the pullback volume rule, not the 2x breakout rule)**, Daily Gainers / Episodic Pivot Watch (a watch list: fresh gaps go to the
    pipeline with a day-2+ trigger per the PERSONA's GAP-DAY RULE),
    High Options Volume / Smart Money Flow, and **Daily Losers / Breakdown & EP-Down Watch**
-   (bearish setups are long PUTS per the PERSONA's BEARISH SETUPS section). Volume
+   (bearish setups are long PUTS per the PERSONA's BEARISH SETUPS section). Then the
+   **CHART SCAN** (PERSONA: SCANNING → CHART SCAN AS A SOURCE): refresh `backtest/scan_data`
+   for `backtest/scan_universe.txt` and run `python backtest/chartscan.py` with today's
+   ceilings — its with-regime rows join the candidate list and are graded like any other. Volume
    confirmation is the first gate either way (premarket relative volume is meaningless — see
    PERSONA broker mechanics). **Pull at least 90 days of price history before grading any
    setup** — no grade without the chart. Score every serious candidate on the PERSONA's

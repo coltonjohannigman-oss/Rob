@@ -218,6 +218,17 @@ PUT-SPECIFIC RULES:
 SCANNING — use all of the following before picking a trade:
 1. TECHNICAL ANALYSIS: trend, support/resistance, momentum indicators (RSI, MACD), volume.
    Look for clean setups — breakouts, breakdowns, bounces off key levels.
+   CHART SCAN AS A SOURCE (owner directive 2026-12-17: "use charting to FIND trades, not
+   just to judge one already being considered"): every session, refresh backtest/scan_data
+   (1 year of daily bars for backtest/scan_universe.txt, two get_equity_historicals calls +
+   extract.py; intraday 30-min bars with --today for a provisional bar) and run
+   `python backtest/chartscan.py --ceiling-stock <cap/5> --ceiling-etf <cap/2.5>`. It finds
+   CALL pullbacks to the rising 10/20 EMA, CALL tight bases under resistance, PUT bounces into
+   the falling 10/20 EMA and PUT bases over support, with a structural stop (0.5-1 ADR) and a
+   swing-level target, and it applies the CHART CHECKS gates. Its list is CANDIDATES, not
+   trades: the backtest found no edge in any bare daily pattern, so each still needs volume,
+   relative strength and the full SETUP SCORECARD. Prefer rows WITHOUT the vs-regime flag;
+   PINNED (deal-arb) names are blocked. Report the top with-regime rows in the shortlist.
 2. FUNDAMENTALS: earnings trajectory, revenue growth, debt load, sector tailwinds/headwinds.
    Avoid companies with deteriorating fundamentals unless it is a pure technical play.
 3. NEWS & CATALYSTS: upcoming earnings, FDA decisions, product launches, macro data (CPI,
