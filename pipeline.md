@@ -133,6 +133,14 @@ Format: **date | ticker | dir | score | blocking gate | price that day | outcome
   - Alert 1278d34a (NTSK > $37.70) is obsolete; the owner can delete it.
 - **11:45 CT:** NTSK $39.10, faded from the $40.01 high. Spread mark ~$2.78, about flat vs the $2.75 entry. 30-min closes $39.52 and $39.58, still above $37.70. TP1 6b256083 working, unfilled. Hold.
   - TENB broke $58.43 in the 9:30 bar (high $58.72, close $58.61, 250k shares), then faded to $57.20 on light volume. The breakout failed for now. The slot is taken anyway; keep it on watch.
+- **1:47 CT (session-end wrap):**
+  - NTSK $39.10 (+8.5%). 30-min closes since 11:45: $39.01, $39.40, $39.09, $38.99, all above the $37.70 stop. Spread mark ~$2.73 (−1%). TP1 6b256083 still working. Holding over the weekend: no earnings inside the hold, and the plan is unchanged.
+  - Broker cash $2,802.28 = ledger; options value $816; account $3,618.28.
+  - TENB $56.57: the breakout failed (below $58.43 since 11:30). Keep the trigger; it needs a reclaim on volume.
+  - BBIO $91.96: not triggered ($92.75).
+  - QQQ $676.40 (+1.4%), SPY $726.71 (+1.4%): day 2 after the FTD holding up. Next session, re-check whether the 20-EMAs have turned up (→ RISK-ON).
+  - Chart-scan refresh deferred to Monday premarket, so it runs on complete 12/18 daily bars instead of a provisional one.
+  - Monday to-do: NTSK stop audit (30-min closes vs $37.70; net ≤ ~$1.93); TP1 status; regime re-score; chart scan refresh; TENB/BBIO/XENE/WOLF triggers; paper day-10 marks for BIRK/SYM.
 
 ### Session 2026-12-17 (Thu) — regime turning up: 12/16 SPY +1.1% on 64.9M (< 75.8M, NOT distribution), QQQ +2.0% to $638.94. 12/17 gap-up: SPY ~$712 (+2.3%), QQQ ~$659 (+3.2%, back above its 10-EMA ~$642, near the 20-EMA), IWM $263 (+1.8%), VIX 21.7. Ledger $2,896.18 vs broker $2,895.55 pre-exit ($0.63 = fees).
 - **COIN STOPPED OUT 10:01 CT.** 30-min closes: $91.05 (8:30 bar), $90.88 (9:00 bar, $92.50 spike rejected), **$91.92** (9:30 bar) > $91.60. TP1 cancelled (confirmed), 2x closed @ $3.66 net ($732, order 6b240746). −$148 (−16.8%). Trade #15 in trades.md.
