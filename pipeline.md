@@ -121,6 +121,10 @@ Format: **date | ticker | dir | score | blocking gate | price that day | outcome
   - Stop plan: a 30-min close < $37.70 (alert set) or the net value down 30% (~$1.93).
   - Profit plan: close 1 @ $4.10 GTC; then the rest's stop to breakeven, out @ $4.50+.
 - BBIO: tagged $92.92 on thin volume, faded to $91.76. Not triggered.
+- **9:31 CT:** NTSK order 6b254b95 still UNFILLED at $2.75 (net mid $2.85: long $5.60/$6.00, short $2.90/$3.00). NTSK $39.14. DON'T CHASE OK (max entry $40.12). Asked the owner about $2.85.
+  - Scans show a sector ROTATION: software/cyber up broadly (FTNT +8.3%, TENB +8.4% to $57.48 near its $58.43 high, ZS +8%, CRWD +7.9%, PANW +7%, S +7.2%); memory/semis down hard (MU −10.6%, SNDK −10.5%, WDC −6.8%, STX −6%, LRCX −4.5%, AMAT, INTC), all on low RVOL so far.
+  - Both directions are over the ceiling or one-slot-limited (Level 2 = one position, reserved for NTSK). TENB goes to the pipeline: trigger a break of $58.43 on volume.
+  - Paper bounce: the market is not falling → no qualifying event.
 
 ### Session 2026-12-17 (Thu) — regime turning up: 12/16 SPY +1.1% on 64.9M (< 75.8M, NOT distribution), QQQ +2.0% to $638.94. 12/17 gap-up: SPY ~$712 (+2.3%), QQQ ~$659 (+3.2%, back above its 10-EMA ~$642, near the 20-EMA), IWM $263 (+1.8%), VIX 21.7. Ledger $2,896.18 vs broker $2,895.55 pre-exit ($0.63 = fees).
 - **COIN STOPPED OUT 10:01 CT.** 30-min closes: $91.05 (8:30 bar), $90.88 (9:00 bar, $92.50 spike rejected), **$91.92** (9:30 bar) > $91.60. TP1 cancelled (confirmed), 2x closed @ $3.66 net ($732, order 6b240746). −$148 (−16.8%). Trade #15 in trades.md.
