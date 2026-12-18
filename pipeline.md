@@ -131,6 +131,8 @@ Format: **date | ticker | dir | score | blocking gate | price that day | outcome
   - Stop: 30-min close < $37.70 (alert d6db4d54) or net ≤ ~$1.93. After TP1 fills, the remaining 2 get a breakeven stop ($2.75) and exit at $4.50+.
   - TENB $58.12, just under its $58.43 trigger. Watch only: Level 2 allows one position, and NTSK holds the slot.
   - Alert 1278d34a (NTSK > $37.70) is obsolete; the owner can delete it.
+- **11:45 CT:** NTSK $39.10, faded from the $40.01 high. Spread mark ~$2.78, about flat vs the $2.75 entry. 30-min closes $39.52 and $39.58, still above $37.70. TP1 6b256083 working, unfilled. Hold.
+  - TENB broke $58.43 in the 9:30 bar (high $58.72, close $58.61, 250k shares), then faded to $57.20 on light volume. The breakout failed for now. The slot is taken anyway; keep it on watch.
 
 ### Session 2026-12-17 (Thu) — regime turning up: 12/16 SPY +1.1% on 64.9M (< 75.8M, NOT distribution), QQQ +2.0% to $638.94. 12/17 gap-up: SPY ~$712 (+2.3%), QQQ ~$659 (+3.2%, back above its 10-EMA ~$642, near the 20-EMA), IWM $263 (+1.8%), VIX 21.7. Ledger $2,896.18 vs broker $2,895.55 pre-exit ($0.63 = fees).
 - **COIN STOPPED OUT 10:01 CT.** 30-min closes: $91.05 (8:30 bar), $90.88 (9:00 bar, $92.50 spike rejected), **$91.92** (9:30 bar) > $91.60. TP1 cancelled (confirmed), 2x closed @ $3.66 net ($732, order 6b240746). −$148 (−16.8%). Trade #15 in trades.md.
