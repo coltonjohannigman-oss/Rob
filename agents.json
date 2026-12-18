@@ -5,7 +5,7 @@
       "name": "Robbin",
       "balance": 3627.43,
       "created_at": "2026-06-29T13:45:01.387963+00:00",
-      "spent": 0.0,
+      "spent": 825.0,
       "realized_pnl": 109.81999999999994
     }
   },
@@ -390,6 +390,14 @@
       "type": "debit",
       "note": "Reconcile to broker cash $3,627.43 (2026-12-17 11:31 CT): $0.75 regulatory/exchange fees on the COIN spread close (4 legs). Funding adjustment per owner rule 'match the broker'.",
       "timestamp": "2026-12-17T17:32:00+00:00"
+    },
+    {
+      "id": "bf51a6ce",
+      "agent_id": "b7763d77",
+      "amount": -825.0,
+      "type": "debit",
+      "note": "NTSK Jan15'27 $35/$40C debit spread x3 @ $2.75 (order 6b254b95, filled 9:32 CT 12/18)",
+      "timestamp": "2026-12-18T16:33:56.893689+00:00"
     }
   ]
 }

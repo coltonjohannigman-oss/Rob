@@ -125,6 +125,12 @@ Format: **date | ticker | dir | score | blocking gate | price that day | outcome
   - Scans show a sector ROTATION: software/cyber up broadly (FTNT +8.3%, TENB +8.4% to $57.48 near its $58.43 high, ZS +8%, CRWD +7.9%, PANW +7%, S +7.2%); memory/semis down hard (MU −10.6%, SNDK −10.5%, WDC −6.8%, STX −6%, LRCX −4.5%, AMAT, INTC), all on low RVOL so far.
   - Both directions are over the ceiling or one-slot-limited (Level 2 = one position, reserved for NTSK). TENB goes to the pipeline: trigger a break of $58.43 on volume.
   - Paper bounce: the market is not falling → no qualifying event.
+- **NTSK FILLED 9:32 CT:** 3x Jan 15 '27 $35/$40C @ $2.75 net ($825; long avg $5.663, short avg $2.913). Recorded with cli buy; fees $0.15 trued up → ledger $2,802.28 cash = broker.
+  - **10:33 CT:** NTSK $39.58 (high of day $40.01). Spread mark ~$2.80 (bid-side ~$2.50). 30-min closes: $38.84, $39.30, $39.54, $39.88, all above $37.70.
+  - **TP1 order 6b256083 working:** close 1 @ $4.10 credit GTC (authorized order management; push sent).
+  - Stop: 30-min close < $37.70 (alert d6db4d54) or net ≤ ~$1.93. After TP1 fills, the remaining 2 get a breakeven stop ($2.75) and exit at $4.50+.
+  - TENB $58.12, just under its $58.43 trigger. Watch only: Level 2 allows one position, and NTSK holds the slot.
+  - Alert 1278d34a (NTSK > $37.70) is obsolete; the owner can delete it.
 
 ### Session 2026-12-17 (Thu) — regime turning up: 12/16 SPY +1.1% on 64.9M (< 75.8M, NOT distribution), QQQ +2.0% to $638.94. 12/17 gap-up: SPY ~$712 (+2.3%), QQQ ~$659 (+3.2%, back above its 10-EMA ~$642, near the 20-EMA), IWM $263 (+1.8%), VIX 21.7. Ledger $2,896.18 vs broker $2,895.55 pre-exit ($0.63 = fees).
 - **COIN STOPPED OUT 10:01 CT.** 30-min closes: $91.05 (8:30 bar), $90.88 (9:00 bar, $92.50 spike rejected), **$91.92** (9:30 bar) > $91.60. TP1 cancelled (confirmed), 2x closed @ $3.66 net ($732, order 6b240746). −$148 (−16.8%). Trade #15 in trades.md.
