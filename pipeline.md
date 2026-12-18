@@ -111,6 +111,17 @@ Format: **date | ticker | dir | score | blocking gate | price that day | outcome
   - SLV $38.16 (−1.1%) recovered off $37.7x; no position (Level 2 = one slot).
   - 12/17 to-do: COIN stop/TP; BIRK/SYM paper day-5 marks; XENE day-2 look; regime read on the 12/16 close volume.
 
+### Session 2026-12-18 (Fri, 8:38 AM CT) — FOLLOW-THROUGH DAY CONFIRMED on 12/17: SPY +3.3% on 76.3M (vs 64.9M), QQQ +4.5% on 60.2M (vs 49.7M). QQQ $667.39 and SPY $719.14 closed above their 10/20-EMAs, but the 20-EMAs are not yet rising → CHOP (calls R1); leaders breaking out are permitted. IWM under its 20-EMA. VIX 19.98. Ladder Level 2 → cap $907, ONE position; ceiling ~$181 / ~$363.
+- Ledger $3,627.43 = broker. Flat at the open.
+- **NTSK broke $37.70 at the open** (cyber group +5–7%: CRWD, PANW, ZS, OKTA).
+  - First-15-min volume 1.64M vs a ~0.65M same-window average (~2.5x) → V2 / S1 / C1 / RS2 / R1 = **7 A**.
+  - Extension 1.79–1.86 ADR on the live 10-EMA (borderline). DON'T CHASE OK (0.7 ADR past the trigger).
+  - Owner approved ("Yes, look it over again"); re-checked at 9:04 CT: $39.32, the 30-min volume still ~2x, holding $38.61–39.57.
+  - **ORDER 6b254b95 working:** buy 3x Jan 15 '27 $35/$40C debit spread @ $2.75 limit (net mid ~$2.85 at placement), GFD.
+  - Stop plan: a 30-min close < $37.70 (alert set) or the net value down 30% (~$1.93).
+  - Profit plan: close 1 @ $4.10 GTC; then the rest's stop to breakeven, out @ $4.50+.
+- BBIO: tagged $92.92 on thin volume, faded to $91.76. Not triggered.
+
 ### Session 2026-12-17 (Thu) — regime turning up: 12/16 SPY +1.1% on 64.9M (< 75.8M, NOT distribution), QQQ +2.0% to $638.94. 12/17 gap-up: SPY ~$712 (+2.3%), QQQ ~$659 (+3.2%, back above its 10-EMA ~$642, near the 20-EMA), IWM $263 (+1.8%), VIX 21.7. Ledger $2,896.18 vs broker $2,895.55 pre-exit ($0.63 = fees).
 - **COIN STOPPED OUT 10:01 CT.** 30-min closes: $91.05 (8:30 bar), $90.88 (9:00 bar, $92.50 spike rejected), **$91.92** (9:30 bar) > $91.60. TP1 cancelled (confirmed), 2x closed @ $3.66 net ($732, order 6b240746). −$148 (−16.8%). Trade #15 in trades.md.
 - Ledger now $3,628.18, realized +$109.82, 15 closed 8W/7L, PF 1.24, losing streak 5 → ladder Level 2 (25% cap = ~$907, one position).
