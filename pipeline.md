@@ -140,6 +140,7 @@ Format: **date | ticker | dir | score | blocking gate | price that day | outcome
   - BBIO $91.96: not triggered ($92.75).
   - QQQ $676.40 (+1.4%), SPY $726.71 (+1.4%): day 2 after the FTD holding up. Next session, re-check whether the 20-EMAs have turned up (→ RISK-ON).
   - Chart-scan refresh deferred to Monday premarket, so it runs on complete 12/18 daily bars instead of a provisional one.
+- **2:50 CT final check:** 30-min closes $39.42 (1:30 bar) and $39.33 (2:00 bar), above $37.70. NTSK $39.29. Spread mark ~$3.03 (+10%; the long leg's quote is wide, $5.40/$6.20). TP1 unfilled. No stop; holding into the weekend.
   - Monday to-do: NTSK stop audit (30-min closes vs $37.70; net ≤ ~$1.93); TP1 status; regime re-score; chart scan refresh; TENB/BBIO/XENE/WOLF triggers; paper day-10 marks for BIRK/SYM.
 
 ### Session 2026-12-17 (Thu) — regime turning up: 12/16 SPY +1.1% on 64.9M (< 75.8M, NOT distribution), QQQ +2.0% to $638.94. 12/17 gap-up: SPY ~$712 (+2.3%), QQQ ~$659 (+3.2%, back above its 10-EMA ~$642, near the 20-EMA), IWM $263 (+1.8%), VIX 21.7. Ledger $2,896.18 vs broker $2,895.55 pre-exit ($0.63 = fees).
