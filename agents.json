@@ -3,7 +3,7 @@
     "b7763d77": {
       "id": "b7763d77",
       "name": "Robbin",
-      "balance": 3627.43,
+      "balance": 3627.28,
       "created_at": "2026-06-29T13:45:01.387963+00:00",
       "spent": 825.0,
       "realized_pnl": 109.81999999999994
@@ -398,6 +398,14 @@
       "type": "debit",
       "note": "NTSK Jan15'27 $35/$40C debit spread x3 @ $2.75 (order 6b254b95, filled 9:32 CT 12/18)",
       "timestamp": "2026-12-18T16:33:56.893689+00:00"
+    },
+    {
+      "id": "fee12181",
+      "agent_id": "b7763d77",
+      "amount": -0.15,
+      "type": "debit",
+      "note": "Reconcile to broker cash $2,802.28 (2026-12-18 10:33 CT): $0.15 fees on the NTSK spread open (2 legs x3). Funding adjustment per owner rule 'match the broker'.",
+      "timestamp": "2026-12-18T16:33:00+00:00"
     }
   ]
 }
